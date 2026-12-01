@@ -744,6 +744,25 @@ public final class ExamGameTest {
                             && run.members().stream().map(member -> member.player.blockPosition()).distinct().count() == MAP_SPAWN_POINTS,
                             "the boss hall did not receive twenty separated players");
                 })
+                .thenWaitUntil(() -> helper.assertTrue(!ExamGame.run().inIntro(), "headmaster intro still running"))
+                .thenExecute(() -> {
+                    ExamRun run = ExamGame.run();
+                    Vec3 at = run.boss().hall.boss();
+                    a.teleportTo(run.level(), at.x, at.y, at.z, Set.of(), 0, 0, true);
+                    clientLoaded(a);
+                })
+                .thenWaitUntil(() -> helper.assertTrue(ExamGame.run().boss().statusText().equals(
+                        a.getScoreboardName() + " · 위치 기록 1/3"), "first footprint did not sample the nearest student"))
+                .thenExecute(() -> {
+                    ExamRun run = ExamGame.run();
+                    Vec3 at = run.boss().hall.boss().add(7, 0, 0);
+                    a.teleportTo(run.level(), at.x, at.y, at.z, Set.of(), 0, 0, true);
+                    clientLoaded(a);
+                })
+                .thenWaitUntil(() -> helper.assertTrue(ExamGame.run().boss().statusText().startsWith("역재생 3/3"),
+                        "an early footprint fired before the last two"))
+                .thenWaitUntil(() -> helper.assertTrue(ExamGame.run().boss().stunned(),
+                        "the first footprint did not rebound onto the headmaster"))
                 .thenExecute(() -> {
                     ExamRun run = ExamGame.run();
                     run.skip();

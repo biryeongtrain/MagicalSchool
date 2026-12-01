@@ -13,6 +13,7 @@ import kim.biryeong.minigame.magic.spell.Burst;
 import kim.biryeong.minigame.magic.spell.School;
 import kim.biryeong.minigame.magic.spell.Targeting;
 import kim.biryeong.minigame.magic.status.Statuses;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerBossEvent;
 import net.minecraft.server.level.ServerLevel;
@@ -64,6 +65,7 @@ public final class Boss {
     private boolean sealedOnce;
     private @Nullable Seal seal;
     private int attackIndex;
+    private @Nullable Footnote footnote;
 
     private Boss(int act, Mob mob, RunMap.BossHall hall, int players, int now) {
         this.act = act;
@@ -164,6 +166,9 @@ public final class Boss {
     }
 
     String statusText() {
+        if (footnote != null) {
+            return footnote.status();
+        }
         if (andlist != null) {
             return andlist.status();
         }
@@ -300,7 +305,7 @@ public final class Boss {
             if (look != null) {
                 mob.lookAt(net.minecraft.commands.arguments.EntityAnchorArgument.Anchor.EYES, look.getEyePosition());
             }
-            if (now >= nextHop && seal == null && !stunned()) {
+            if (footnote == null && now >= nextHop && seal == null && !stunned()) {
                 hop(level);
                 nextHop = now + 20 * 12;
             }
@@ -320,6 +325,10 @@ public final class Boss {
             return;
         }
         if (stunned()) {
+            return;
+        }
+        if (footnote != null) {
+            footnote.tick(level, run, now, alive);
             return;
         }
         if (now >= nextAttack && !alive.isEmpty()) {
@@ -410,6 +419,7 @@ public final class Boss {
     }
 
     private void cancelAttacks() {
+        footnote = null;
         telegraphs.forEach(Telegraph::cancel);
         updateCastPose();
     }
@@ -425,7 +435,16 @@ public final class Boss {
     }
 
     private void attack(ServerLevel level, ExamRun run, List<ServerPlayer> alive) {
-        int pattern = attackIndex++ % 3;
+        int cycle = act == 1 ? 4 : 3;
+        int pattern = attackIndex++ % cycle;
+        if (act == 1 && pattern == 0) {
+            ServerPlayer scribe = nearest(alive);
+            footnote = new Footnote(scribe, run.now());
+            run.broadcastTitle(Component.literal("역순 필사").withColor(0xCBB8FF),
+                    Component.literal(scribe.getScoreboardName() + " · 학장 발밑을 지나세요"), 4, 42, 8);
+            Targeting.sound(level, mob.position(), SoundEvents.ENCHANTMENT_TABLE_USE, 1.4f, 0.65f);
+            return;
+        }
         if (act == 0) {
             switch (pattern) {
                 case 0 -> slam(level, run, 6.5f, 9);
@@ -433,11 +452,95 @@ public final class Boss {
                 default -> rain(level, run, spots(level, alive, 3 + run.playerCount() / 3), 2.2f, 6);
             }
         } else {
-            switch (pattern) {
+            switch (pattern - 1) {
                 case 0 -> rain(level, run, spots(level, alive, Math.min(alive.size(), 6) + 1), 2.5f, 7);
                 case 1 -> grid(level, run);
                 default -> slam(level, run, 5.5f, 8);
             }
+        }
+    }
+
+    /** The student's route writes the score. Three notes sound again from last to first. */
+    private final class Footnote {
+        private static final int BEAT = 20;
+        private static final float RADIUS = 2.8f;
+        private final ServerPlayer scribe;
+        private final List<Vec3> marks = new ArrayList<>(3);
+        private int nextBeat;
+        private int played;
+        private boolean replay;
+
+        Footnote(ServerPlayer scribe, int now) {
+            this.scribe = scribe;
+            nextBeat = now + 40;
+        }
+
+        String status() {
+            return replay ? "역재생 " + played + "/3 · 원 밖으로" :
+                    scribe.getScoreboardName() + " · 위치 기록 " + marks.size() + "/3";
+        }
+
+        void tick(ServerLevel level, ExamRun run, int now, List<ServerPlayer> alive) {
+            if (!replay && !alive.contains(scribe)) {
+                footnote = null;
+                nextAttack = now + BEAT;
+                return;
+            }
+            if (now % 5 == 0) {
+                for (Vec3 at : marks.subList(0, marks.size() - played)) {
+                    level.sendParticles(ParticleTypes.END_ROD,
+                            at.x, at.y + .25, at.z, 3, .18, .12, .18, .01);
+                }
+            }
+            if (now < nextBeat) {
+                return;
+            }
+            nextBeat = now + BEAT;
+            if (!replay) {
+                Vec3 at = Targeting.floor(level, scribe.position(), 6);
+                marks.add(at);
+                Burst.shockwave(level, at.add(0, .1, 0), SpellElement.LIGHT, RADIUS, FLAT);
+                Targeting.sound(level, at, SoundEvents.AMETHYST_BLOCK_CHIME, 1.6f, pitch(marks.size()));
+                if (marks.size() == 3) {
+                    replay = true;
+                    run.broadcastTitle(Component.literal("역재생").withColor(0xFF927F),
+                            Component.literal("마지막 발자국부터 터집니다"), 2, 22, 6);
+                }
+                return;
+            }
+            if (played == marks.size()) {
+                return;
+            }
+            Vec3 at = marks.get(marks.size() - 1 - played++);
+            Targeting.sound(level, at, SoundEvents.AMETHYST_BLOCK_CHIME, 1.6f, pitch(4 - played));
+            castAttack(level, List.of(at), RADIUS, BEAT - 2, SpellElement.VOID, "circle_void_outer", () -> {
+                for (ServerPlayer player : run.alivePlayers()) {
+                    if (Foe.telegraphCovers(at, RADIUS, player.position())) {
+                        run.hurt(player, mob, 6);
+                    }
+                }
+                if (Foe.telegraphCovers(at, RADIUS, Targeting.floor(level, mob.position(), 6))) {
+                    stunnedUntil = run.now() + 60;
+                    run.broadcastTitle(Component.literal("오답 반사").withColor(0xFFE19B),
+                            Component.literal("학장 기절 · 3초간 주문 피해 증가"), 2, 28, 8);
+                    Burst.shockwave(level, mob.position(), SpellElement.LIGHT, 5, FLAT);
+                    Targeting.sound(level, mob.position(), SoundEvents.BEACON_ACTIVATE, 1.3f, 1.5f);
+                    footnote = null;
+                } else if (played == 3) {
+                    footnote = null;
+                }
+                if (footnote == null) {
+                    nextAttack = run.now() + 60;
+                }
+            });
+        }
+
+        private float pitch(int note) {
+            return switch (note) {
+                case 1 -> .8f;
+                case 2 -> 1f;
+                default -> 1.2f;
+            };
         }
     }
 
