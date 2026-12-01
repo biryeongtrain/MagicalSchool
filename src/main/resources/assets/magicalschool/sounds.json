@@ -1,0 +1,38 @@
+{
+  "bgm.snap": {
+    "sounds": [
+      {
+        "attenuation_distance": 0,
+        "name": "magicalschool:bgm/snap",
+        "stream": true
+      }
+    ]
+  },
+  "bgm.magical_girl": {
+    "sounds": [
+      {
+        "attenuation_distance": 0,
+        "name": "magicalschool:bgm/magical_girl",
+        "stream": true
+      }
+    ]
+  },
+  "bgm.dragon_flame": {
+    "sounds": [
+      {
+        "attenuation_distance": 0,
+        "name": "magicalschool:bgm/dragon_flame",
+        "stream": true
+      }
+    ]
+  },
+  "bgm.checkmate": {
+    "sounds": [
+      {
+        "attenuation_distance": 0,
+        "name": "magicalschool:bgm/checkmate",
+        "stream": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,8324 @@
+{
+  "font": "magicalschool:vfx",
+  "cooldownFrames": 32,
+  "sprites": {
+    "circle_fire_outer": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue000\uf000\ue001\uf001\n\ue002\uf000\ue003\uf001"
+    },
+    "circle_fire_inner": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue004\uf000\ue005\uf001\n\ue006\uf000\ue007\uf001"
+    },
+    "circle_frost_outer": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue008\uf000\ue009\uf001\n\ue00a\uf000\ue00b\uf001"
+    },
+    "circle_frost_inner": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue00c\uf000\ue00d\uf001\n\ue00e\uf000\ue00f\uf001"
+    },
+    "circle_storm_outer": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue010\uf000\ue011\uf001\n\ue012\uf000\ue013\uf001"
+    },
+    "circle_storm_inner": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue014\uf000\ue015\uf001\n\ue016\uf000\ue017\uf001"
+    },
+    "circle_void_outer": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue018\uf000\ue019\uf001\n\ue01a\uf000\ue01b\uf001"
+    },
+    "circle_void_inner": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue01c\uf000\ue01d\uf001\n\ue01e\uf000\ue01f\uf001"
+    },
+    "circle_light_outer": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue020\uf000\ue021\uf001\n\ue022\uf000\ue023\uf001"
+    },
+    "circle_light_inner": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue024\uf000\ue025\uf001\n\ue026\uf000\ue027\uf001"
+    },
+    "circle_earth_outer": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue028\uf000\ue029\uf001\n\ue02a\uf000\ue02b\uf001"
+    },
+    "circle_earth_inner": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue02c\uf000\ue02d\uf001\n\ue02e\uf000\ue02f\uf001"
+    },
+    "emblem_ignis": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue030\uf001"
+    },
+    "emblem_flamma": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue031\uf001"
+    },
+    "emblem_phoenix": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue032\uf001"
+    },
+    "emblem_sol": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue033\uf001"
+    },
+    "emblem_glacies": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue034\uf001"
+    },
+    "emblem_frigor": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue035\uf001"
+    },
+    "emblem_nivis": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue036\uf001"
+    },
+    "emblem_hiems": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue037\uf001"
+    },
+    "emblem_terra": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue038\uf001"
+    },
+    "emblem_saxum": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue039\uf001"
+    },
+    "emblem_mons": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue03a\uf001"
+    },
+    "emblem_terra_motus": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue03b\uf001"
+    },
+    "emblem_scintilla": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue03c\uf001"
+    },
+    "emblem_fulgur": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue03d\uf001"
+    },
+    "emblem_tonitrus": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue03e\uf001"
+    },
+    "emblem_volturna": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue03f\uf001"
+    },
+    "emblem_umbra": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue040\uf001"
+    },
+    "emblem_nox": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue041\uf001"
+    },
+    "emblem_vinculum": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue042\uf001"
+    },
+    "emblem_abyssus": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue043\uf001"
+    },
+    "emblem_sanatio": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue044\uf001"
+    },
+    "emblem_aegis": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue045\uf001"
+    },
+    "emblem_sanctuarium": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue046\uf001"
+    },
+    "emblem_lux": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue047\uf001"
+    },
+    "emblem_cineres": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue048\uf001"
+    },
+    "emblem_fornax": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue049\uf001"
+    },
+    "emblem_gelu": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue04a\uf001"
+    },
+    "emblem_speculum": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue04b\uf001"
+    },
+    "emblem_vallum": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue04c\uf001"
+    },
+    "emblem_praesidium": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue04d\uf001"
+    },
+    "emblem_arcus": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue04e\uf001"
+    },
+    "emblem_fulmen": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue04f\uf001"
+    },
+    "emblem_lacuna": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue050\uf001"
+    },
+    "emblem_silentium": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue051\uf001"
+    },
+    "emblem_lumen": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue052\uf001"
+    },
+    "emblem_lucerna": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue053\uf001"
+    },
+    "halo_nodes5": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue054\uf000\ue055\uf001\n\ue056\uf000\ue057\uf001"
+    },
+    "halo_nodes8": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue058\uf000\ue059\uf001\n\ue05a\uf000\ue05b\uf001"
+    },
+    "halo_star": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue05c\uf000\ue05d\uf001\n\ue05e\uf000\ue05f\uf001"
+    },
+    "swirl": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue060\uf000\ue061\uf001\n\ue062\uf000\ue063\uf001"
+    },
+    "scorch": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue064\uf000\ue065\uf001\n\ue066\uf000\ue067\uf001"
+    },
+    "glow": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue068\uf001"
+    },
+    "orb": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue069\uf001"
+    },
+    "orb_fade1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue06a\uf001"
+    },
+    "orb_fade2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue06b\uf001"
+    },
+    "orb_fade3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue06c\uf001"
+    },
+    "flare": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue06d\uf001"
+    },
+    "ring": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue06e\uf000\ue06f\uf001\n\ue070\uf000\ue071\uf001"
+    },
+    "ring_fade1": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue072\uf000\ue073\uf001\n\ue074\uf000\ue075\uf001"
+    },
+    "ring_fade2": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue076\uf000\ue077\uf001\n\ue078\uf000\ue079\uf001"
+    },
+    "orbit": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue07a\uf000\ue07b\uf001\n\ue07c\uf000\ue07d\uf001"
+    },
+    "beam": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue07e\uf001"
+    },
+    "bolt_a": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue07f\uf001"
+    },
+    "bolt_b": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue080\uf001"
+    },
+    "bolt_c": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue081\uf001"
+    },
+    "shard": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue082\uf001"
+    },
+    "void_orb": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue083\uf001"
+    },
+    "hud_slot_ignis_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue084\uf001"
+    },
+    "hud_slot_ignis_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue085\uf001"
+    },
+    "hud_slot_ignis_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue086\uf001"
+    },
+    "hud_slot_ignis_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue087\uf001"
+    },
+    "hud_slot_ignis_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue088\uf001"
+    },
+    "hud_slot_ignis_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue089\uf001"
+    },
+    "hud_slot_ignis_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue08a\uf001"
+    },
+    "hud_slot_ignis_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue08b\uf001"
+    },
+    "hud_slot_ignis_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue08c\uf001"
+    },
+    "hud_slot_ignis_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue08d\uf001"
+    },
+    "hud_slot_ignis_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue08e\uf001"
+    },
+    "hud_slot_ignis_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue08f\uf001"
+    },
+    "hud_slot_ignis_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue090\uf001"
+    },
+    "hud_slot_ignis_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue091\uf001"
+    },
+    "hud_slot_ignis_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue092\uf001"
+    },
+    "hud_slot_ignis_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue093\uf001"
+    },
+    "hud_slot_ignis_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue094\uf001"
+    },
+    "hud_slot_ignis_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue095\uf001"
+    },
+    "hud_slot_ignis_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue096\uf001"
+    },
+    "hud_slot_ignis_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue097\uf001"
+    },
+    "hud_slot_ignis_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue098\uf001"
+    },
+    "hud_slot_ignis_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue099\uf001"
+    },
+    "hud_slot_ignis_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue09a\uf001"
+    },
+    "hud_slot_ignis_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue09b\uf001"
+    },
+    "hud_slot_ignis_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue09c\uf001"
+    },
+    "hud_slot_ignis_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue09d\uf001"
+    },
+    "hud_slot_ignis_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue09e\uf001"
+    },
+    "hud_slot_ignis_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue09f\uf001"
+    },
+    "hud_slot_ignis_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0a0\uf001"
+    },
+    "hud_slot_ignis_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0a1\uf001"
+    },
+    "hud_slot_ignis_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0a2\uf001"
+    },
+    "hud_slot_ignis_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0a3\uf001"
+    },
+    "hud_slot_ignis_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0a4\uf001"
+    },
+    "hud_slot_ignis_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0a5\uf001"
+    },
+    "hud_name_ignis": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue0a6\uf000\ue0a7\uf000\ue0a8\uf001",
+      "ink": 91
+    },
+    "hud_slot_flamma_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0a9\uf001"
+    },
+    "hud_slot_flamma_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0aa\uf001"
+    },
+    "hud_slot_flamma_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0ab\uf001"
+    },
+    "hud_slot_flamma_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0ac\uf001"
+    },
+    "hud_slot_flamma_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0ad\uf001"
+    },
+    "hud_slot_flamma_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0ae\uf001"
+    },
+    "hud_slot_flamma_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0af\uf001"
+    },
+    "hud_slot_flamma_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0b0\uf001"
+    },
+    "hud_slot_flamma_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0b1\uf001"
+    },
+    "hud_slot_flamma_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0b2\uf001"
+    },
+    "hud_slot_flamma_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0b3\uf001"
+    },
+    "hud_slot_flamma_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0b4\uf001"
+    },
+    "hud_slot_flamma_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0b5\uf001"
+    },
+    "hud_slot_flamma_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0b6\uf001"
+    },
+    "hud_slot_flamma_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0b7\uf001"
+    },
+    "hud_slot_flamma_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0b8\uf001"
+    },
+    "hud_slot_flamma_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0b9\uf001"
+    },
+    "hud_slot_flamma_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0ba\uf001"
+    },
+    "hud_slot_flamma_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0bb\uf001"
+    },
+    "hud_slot_flamma_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0bc\uf001"
+    },
+    "hud_slot_flamma_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0bd\uf001"
+    },
+    "hud_slot_flamma_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0be\uf001"
+    },
+    "hud_slot_flamma_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0bf\uf001"
+    },
+    "hud_slot_flamma_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0c0\uf001"
+    },
+    "hud_slot_flamma_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0c1\uf001"
+    },
+    "hud_slot_flamma_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0c2\uf001"
+    },
+    "hud_slot_flamma_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0c3\uf001"
+    },
+    "hud_slot_flamma_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0c4\uf001"
+    },
+    "hud_slot_flamma_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0c5\uf001"
+    },
+    "hud_slot_flamma_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0c6\uf001"
+    },
+    "hud_slot_flamma_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0c7\uf001"
+    },
+    "hud_slot_flamma_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0c8\uf001"
+    },
+    "hud_slot_flamma_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0c9\uf001"
+    },
+    "hud_slot_flamma_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0ca\uf001"
+    },
+    "hud_name_flamma": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue0cb\uf000\ue0cc\uf001",
+      "ink": 71
+    },
+    "hud_slot_phoenix_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0cd\uf001"
+    },
+    "hud_slot_phoenix_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0ce\uf001"
+    },
+    "hud_slot_phoenix_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0cf\uf001"
+    },
+    "hud_slot_phoenix_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0d0\uf001"
+    },
+    "hud_slot_phoenix_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0d1\uf001"
+    },
+    "hud_slot_phoenix_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0d2\uf001"
+    },
+    "hud_slot_phoenix_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0d3\uf001"
+    },
+    "hud_slot_phoenix_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0d4\uf001"
+    },
+    "hud_slot_phoenix_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0d5\uf001"
+    },
+    "hud_slot_phoenix_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0d6\uf001"
+    },
+    "hud_slot_phoenix_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0d7\uf001"
+    },
+    "hud_slot_phoenix_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0d8\uf001"
+    },
+    "hud_slot_phoenix_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0d9\uf001"
+    },
+    "hud_slot_phoenix_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0da\uf001"
+    },
+    "hud_slot_phoenix_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0db\uf001"
+    },
+    "hud_slot_phoenix_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0dc\uf001"
+    },
+    "hud_slot_phoenix_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0dd\uf001"
+    },
+    "hud_slot_phoenix_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0de\uf001"
+    },
+    "hud_slot_phoenix_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0df\uf001"
+    },
+    "hud_slot_phoenix_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0e0\uf001"
+    },
+    "hud_slot_phoenix_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0e1\uf001"
+    },
+    "hud_slot_phoenix_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0e2\uf001"
+    },
+    "hud_slot_phoenix_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0e3\uf001"
+    },
+    "hud_slot_phoenix_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0e4\uf001"
+    },
+    "hud_slot_phoenix_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0e5\uf001"
+    },
+    "hud_slot_phoenix_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0e6\uf001"
+    },
+    "hud_slot_phoenix_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0e7\uf001"
+    },
+    "hud_slot_phoenix_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0e8\uf001"
+    },
+    "hud_slot_phoenix_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0e9\uf001"
+    },
+    "hud_slot_phoenix_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0ea\uf001"
+    },
+    "hud_slot_phoenix_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0eb\uf001"
+    },
+    "hud_slot_phoenix_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0ec\uf001"
+    },
+    "hud_slot_phoenix_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0ed\uf001"
+    },
+    "hud_slot_phoenix_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0ee\uf001"
+    },
+    "hud_name_phoenix": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue0ef\uf000\ue0f0\uf000\ue0f1\uf001",
+      "ink": 91
+    },
+    "hud_slot_sol_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0f2\uf001"
+    },
+    "hud_slot_sol_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0f3\uf001"
+    },
+    "hud_slot_sol_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0f4\uf001"
+    },
+    "hud_slot_sol_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0f5\uf001"
+    },
+    "hud_slot_sol_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0f6\uf001"
+    },
+    "hud_slot_sol_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0f7\uf001"
+    },
+    "hud_slot_sol_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0f8\uf001"
+    },
+    "hud_slot_sol_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0f9\uf001"
+    },
+    "hud_slot_sol_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0fa\uf001"
+    },
+    "hud_slot_sol_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0fb\uf001"
+    },
+    "hud_slot_sol_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0fc\uf001"
+    },
+    "hud_slot_sol_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0fd\uf001"
+    },
+    "hud_slot_sol_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0fe\uf001"
+    },
+    "hud_slot_sol_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue0ff\uf001"
+    },
+    "hud_slot_sol_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue100\uf001"
+    },
+    "hud_slot_sol_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue101\uf001"
+    },
+    "hud_slot_sol_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue102\uf001"
+    },
+    "hud_slot_sol_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue103\uf001"
+    },
+    "hud_slot_sol_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue104\uf001"
+    },
+    "hud_slot_sol_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue105\uf001"
+    },
+    "hud_slot_sol_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue106\uf001"
+    },
+    "hud_slot_sol_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue107\uf001"
+    },
+    "hud_slot_sol_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue108\uf001"
+    },
+    "hud_slot_sol_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue109\uf001"
+    },
+    "hud_slot_sol_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue10a\uf001"
+    },
+    "hud_slot_sol_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue10b\uf001"
+    },
+    "hud_slot_sol_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue10c\uf001"
+    },
+    "hud_slot_sol_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue10d\uf001"
+    },
+    "hud_slot_sol_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue10e\uf001"
+    },
+    "hud_slot_sol_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue10f\uf001"
+    },
+    "hud_slot_sol_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue110\uf001"
+    },
+    "hud_slot_sol_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue111\uf001"
+    },
+    "hud_slot_sol_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue112\uf001"
+    },
+    "hud_slot_sol_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue113\uf001"
+    },
+    "hud_name_sol": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue114\uf001",
+      "ink": 29
+    },
+    "hud_slot_glacies_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue115\uf001"
+    },
+    "hud_slot_glacies_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue116\uf001"
+    },
+    "hud_slot_glacies_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue117\uf001"
+    },
+    "hud_slot_glacies_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue118\uf001"
+    },
+    "hud_slot_glacies_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue119\uf001"
+    },
+    "hud_slot_glacies_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue11a\uf001"
+    },
+    "hud_slot_glacies_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue11b\uf001"
+    },
+    "hud_slot_glacies_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue11c\uf001"
+    },
+    "hud_slot_glacies_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue11d\uf001"
+    },
+    "hud_slot_glacies_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue11e\uf001"
+    },
+    "hud_slot_glacies_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue11f\uf001"
+    },
+    "hud_slot_glacies_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue120\uf001"
+    },
+    "hud_slot_glacies_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue121\uf001"
+    },
+    "hud_slot_glacies_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue122\uf001"
+    },
+    "hud_slot_glacies_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue123\uf001"
+    },
+    "hud_slot_glacies_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue124\uf001"
+    },
+    "hud_slot_glacies_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue125\uf001"
+    },
+    "hud_slot_glacies_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue126\uf001"
+    },
+    "hud_slot_glacies_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue127\uf001"
+    },
+    "hud_slot_glacies_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue128\uf001"
+    },
+    "hud_slot_glacies_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue129\uf001"
+    },
+    "hud_slot_glacies_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue12a\uf001"
+    },
+    "hud_slot_glacies_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue12b\uf001"
+    },
+    "hud_slot_glacies_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue12c\uf001"
+    },
+    "hud_slot_glacies_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue12d\uf001"
+    },
+    "hud_slot_glacies_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue12e\uf001"
+    },
+    "hud_slot_glacies_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue12f\uf001"
+    },
+    "hud_slot_glacies_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue130\uf001"
+    },
+    "hud_slot_glacies_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue131\uf001"
+    },
+    "hud_slot_glacies_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue132\uf001"
+    },
+    "hud_slot_glacies_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue133\uf001"
+    },
+    "hud_slot_glacies_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue134\uf001"
+    },
+    "hud_slot_glacies_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue135\uf001"
+    },
+    "hud_slot_glacies_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue136\uf001"
+    },
+    "hud_name_glacies": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue137\uf000\ue138\uf000\ue139\uf001",
+      "ink": 112
+    },
+    "hud_slot_frigor_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue13a\uf001"
+    },
+    "hud_slot_frigor_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue13b\uf001"
+    },
+    "hud_slot_frigor_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue13c\uf001"
+    },
+    "hud_slot_frigor_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue13d\uf001"
+    },
+    "hud_slot_frigor_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue13e\uf001"
+    },
+    "hud_slot_frigor_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue13f\uf001"
+    },
+    "hud_slot_frigor_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue140\uf001"
+    },
+    "hud_slot_frigor_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue141\uf001"
+    },
+    "hud_slot_frigor_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue142\uf001"
+    },
+    "hud_slot_frigor_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue143\uf001"
+    },
+    "hud_slot_frigor_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue144\uf001"
+    },
+    "hud_slot_frigor_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue145\uf001"
+    },
+    "hud_slot_frigor_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue146\uf001"
+    },
+    "hud_slot_frigor_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue147\uf001"
+    },
+    "hud_slot_frigor_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue148\uf001"
+    },
+    "hud_slot_frigor_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue149\uf001"
+    },
+    "hud_slot_frigor_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue14a\uf001"
+    },
+    "hud_slot_frigor_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue14b\uf001"
+    },
+    "hud_slot_frigor_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue14c\uf001"
+    },
+    "hud_slot_frigor_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue14d\uf001"
+    },
+    "hud_slot_frigor_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue14e\uf001"
+    },
+    "hud_slot_frigor_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue14f\uf001"
+    },
+    "hud_slot_frigor_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue150\uf001"
+    },
+    "hud_slot_frigor_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue151\uf001"
+    },
+    "hud_slot_frigor_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue152\uf001"
+    },
+    "hud_slot_frigor_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue153\uf001"
+    },
+    "hud_slot_frigor_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue154\uf001"
+    },
+    "hud_slot_frigor_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue155\uf001"
+    },
+    "hud_slot_frigor_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue156\uf001"
+    },
+    "hud_slot_frigor_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue157\uf001"
+    },
+    "hud_slot_frigor_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue158\uf001"
+    },
+    "hud_slot_frigor_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue159\uf001"
+    },
+    "hud_slot_frigor_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue15a\uf001"
+    },
+    "hud_slot_frigor_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue15b\uf001"
+    },
+    "hud_name_frigor": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue15c\uf000\ue15d\uf000\ue15e\uf001",
+      "ink": 91
+    },
+    "hud_slot_nivis_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue15f\uf001"
+    },
+    "hud_slot_nivis_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue160\uf001"
+    },
+    "hud_slot_nivis_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue161\uf001"
+    },
+    "hud_slot_nivis_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue162\uf001"
+    },
+    "hud_slot_nivis_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue163\uf001"
+    },
+    "hud_slot_nivis_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue164\uf001"
+    },
+    "hud_slot_nivis_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue165\uf001"
+    },
+    "hud_slot_nivis_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue166\uf001"
+    },
+    "hud_slot_nivis_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue167\uf001"
+    },
+    "hud_slot_nivis_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue168\uf001"
+    },
+    "hud_slot_nivis_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue169\uf001"
+    },
+    "hud_slot_nivis_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue16a\uf001"
+    },
+    "hud_slot_nivis_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue16b\uf001"
+    },
+    "hud_slot_nivis_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue16c\uf001"
+    },
+    "hud_slot_nivis_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue16d\uf001"
+    },
+    "hud_slot_nivis_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue16e\uf001"
+    },
+    "hud_slot_nivis_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue16f\uf001"
+    },
+    "hud_slot_nivis_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue170\uf001"
+    },
+    "hud_slot_nivis_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue171\uf001"
+    },
+    "hud_slot_nivis_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue172\uf001"
+    },
+    "hud_slot_nivis_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue173\uf001"
+    },
+    "hud_slot_nivis_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue174\uf001"
+    },
+    "hud_slot_nivis_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue175\uf001"
+    },
+    "hud_slot_nivis_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue176\uf001"
+    },
+    "hud_slot_nivis_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue177\uf001"
+    },
+    "hud_slot_nivis_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue178\uf001"
+    },
+    "hud_slot_nivis_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue179\uf001"
+    },
+    "hud_slot_nivis_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue17a\uf001"
+    },
+    "hud_slot_nivis_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue17b\uf001"
+    },
+    "hud_slot_nivis_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue17c\uf001"
+    },
+    "hud_slot_nivis_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue17d\uf001"
+    },
+    "hud_slot_nivis_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue17e\uf001"
+    },
+    "hud_slot_nivis_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue17f\uf001"
+    },
+    "hud_slot_nivis_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue180\uf001"
+    },
+    "hud_name_nivis": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue181\uf000\ue182\uf001",
+      "ink": 71
+    },
+    "hud_slot_hiems_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue183\uf001"
+    },
+    "hud_slot_hiems_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue184\uf001"
+    },
+    "hud_slot_hiems_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue185\uf001"
+    },
+    "hud_slot_hiems_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue186\uf001"
+    },
+    "hud_slot_hiems_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue187\uf001"
+    },
+    "hud_slot_hiems_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue188\uf001"
+    },
+    "hud_slot_hiems_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue189\uf001"
+    },
+    "hud_slot_hiems_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue18a\uf001"
+    },
+    "hud_slot_hiems_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue18b\uf001"
+    },
+    "hud_slot_hiems_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue18c\uf001"
+    },
+    "hud_slot_hiems_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue18d\uf001"
+    },
+    "hud_slot_hiems_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue18e\uf001"
+    },
+    "hud_slot_hiems_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue18f\uf001"
+    },
+    "hud_slot_hiems_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue190\uf001"
+    },
+    "hud_slot_hiems_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue191\uf001"
+    },
+    "hud_slot_hiems_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue192\uf001"
+    },
+    "hud_slot_hiems_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue193\uf001"
+    },
+    "hud_slot_hiems_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue194\uf001"
+    },
+    "hud_slot_hiems_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue195\uf001"
+    },
+    "hud_slot_hiems_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue196\uf001"
+    },
+    "hud_slot_hiems_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue197\uf001"
+    },
+    "hud_slot_hiems_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue198\uf001"
+    },
+    "hud_slot_hiems_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue199\uf001"
+    },
+    "hud_slot_hiems_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue19a\uf001"
+    },
+    "hud_slot_hiems_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue19b\uf001"
+    },
+    "hud_slot_hiems_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue19c\uf001"
+    },
+    "hud_slot_hiems_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue19d\uf001"
+    },
+    "hud_slot_hiems_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue19e\uf001"
+    },
+    "hud_slot_hiems_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue19f\uf001"
+    },
+    "hud_slot_hiems_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1a0\uf001"
+    },
+    "hud_slot_hiems_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1a1\uf001"
+    },
+    "hud_slot_hiems_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1a2\uf001"
+    },
+    "hud_slot_hiems_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1a3\uf001"
+    },
+    "hud_slot_hiems_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1a4\uf001"
+    },
+    "hud_name_hiems": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue1a5\uf000\ue1a6\uf001",
+      "ink": 71
+    },
+    "hud_slot_terra_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1a7\uf001"
+    },
+    "hud_slot_terra_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1a8\uf001"
+    },
+    "hud_slot_terra_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1a9\uf001"
+    },
+    "hud_slot_terra_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1aa\uf001"
+    },
+    "hud_slot_terra_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1ab\uf001"
+    },
+    "hud_slot_terra_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1ac\uf001"
+    },
+    "hud_slot_terra_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1ad\uf001"
+    },
+    "hud_slot_terra_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1ae\uf001"
+    },
+    "hud_slot_terra_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1af\uf001"
+    },
+    "hud_slot_terra_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1b0\uf001"
+    },
+    "hud_slot_terra_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1b1\uf001"
+    },
+    "hud_slot_terra_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1b2\uf001"
+    },
+    "hud_slot_terra_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1b3\uf001"
+    },
+    "hud_slot_terra_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1b4\uf001"
+    },
+    "hud_slot_terra_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1b5\uf001"
+    },
+    "hud_slot_terra_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1b6\uf001"
+    },
+    "hud_slot_terra_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1b7\uf001"
+    },
+    "hud_slot_terra_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1b8\uf001"
+    },
+    "hud_slot_terra_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1b9\uf001"
+    },
+    "hud_slot_terra_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1ba\uf001"
+    },
+    "hud_slot_terra_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1bb\uf001"
+    },
+    "hud_slot_terra_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1bc\uf001"
+    },
+    "hud_slot_terra_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1bd\uf001"
+    },
+    "hud_slot_terra_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1be\uf001"
+    },
+    "hud_slot_terra_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1bf\uf001"
+    },
+    "hud_slot_terra_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1c0\uf001"
+    },
+    "hud_slot_terra_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1c1\uf001"
+    },
+    "hud_slot_terra_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1c2\uf001"
+    },
+    "hud_slot_terra_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1c3\uf001"
+    },
+    "hud_slot_terra_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1c4\uf001"
+    },
+    "hud_slot_terra_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1c5\uf001"
+    },
+    "hud_slot_terra_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1c6\uf001"
+    },
+    "hud_slot_terra_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1c7\uf001"
+    },
+    "hud_slot_terra_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1c8\uf001"
+    },
+    "hud_name_terra": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue1c9\uf000\ue1ca\uf001",
+      "ink": 50
+    },
+    "hud_slot_saxum_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1cb\uf001"
+    },
+    "hud_slot_saxum_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1cc\uf001"
+    },
+    "hud_slot_saxum_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1cd\uf001"
+    },
+    "hud_slot_saxum_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1ce\uf001"
+    },
+    "hud_slot_saxum_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1cf\uf001"
+    },
+    "hud_slot_saxum_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1d0\uf001"
+    },
+    "hud_slot_saxum_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1d1\uf001"
+    },
+    "hud_slot_saxum_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1d2\uf001"
+    },
+    "hud_slot_saxum_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1d3\uf001"
+    },
+    "hud_slot_saxum_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1d4\uf001"
+    },
+    "hud_slot_saxum_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1d5\uf001"
+    },
+    "hud_slot_saxum_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1d6\uf001"
+    },
+    "hud_slot_saxum_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1d7\uf001"
+    },
+    "hud_slot_saxum_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1d8\uf001"
+    },
+    "hud_slot_saxum_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1d9\uf001"
+    },
+    "hud_slot_saxum_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1da\uf001"
+    },
+    "hud_slot_saxum_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1db\uf001"
+    },
+    "hud_slot_saxum_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1dc\uf001"
+    },
+    "hud_slot_saxum_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1dd\uf001"
+    },
+    "hud_slot_saxum_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1de\uf001"
+    },
+    "hud_slot_saxum_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1df\uf001"
+    },
+    "hud_slot_saxum_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1e0\uf001"
+    },
+    "hud_slot_saxum_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1e1\uf001"
+    },
+    "hud_slot_saxum_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1e2\uf001"
+    },
+    "hud_slot_saxum_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1e3\uf001"
+    },
+    "hud_slot_saxum_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1e4\uf001"
+    },
+    "hud_slot_saxum_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1e5\uf001"
+    },
+    "hud_slot_saxum_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1e6\uf001"
+    },
+    "hud_slot_saxum_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1e7\uf001"
+    },
+    "hud_slot_saxum_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1e8\uf001"
+    },
+    "hud_slot_saxum_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1e9\uf001"
+    },
+    "hud_slot_saxum_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1ea\uf001"
+    },
+    "hud_slot_saxum_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1eb\uf001"
+    },
+    "hud_slot_saxum_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1ec\uf001"
+    },
+    "hud_name_saxum": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue1ed\uf000\ue1ee\uf001",
+      "ink": 50
+    },
+    "hud_slot_mons_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1ef\uf001"
+    },
+    "hud_slot_mons_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1f0\uf001"
+    },
+    "hud_slot_mons_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1f1\uf001"
+    },
+    "hud_slot_mons_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1f2\uf001"
+    },
+    "hud_slot_mons_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1f3\uf001"
+    },
+    "hud_slot_mons_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1f4\uf001"
+    },
+    "hud_slot_mons_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1f5\uf001"
+    },
+    "hud_slot_mons_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1f6\uf001"
+    },
+    "hud_slot_mons_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1f7\uf001"
+    },
+    "hud_slot_mons_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1f8\uf001"
+    },
+    "hud_slot_mons_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1f9\uf001"
+    },
+    "hud_slot_mons_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1fa\uf001"
+    },
+    "hud_slot_mons_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1fb\uf001"
+    },
+    "hud_slot_mons_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1fc\uf001"
+    },
+    "hud_slot_mons_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1fd\uf001"
+    },
+    "hud_slot_mons_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1fe\uf001"
+    },
+    "hud_slot_mons_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue1ff\uf001"
+    },
+    "hud_slot_mons_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue200\uf001"
+    },
+    "hud_slot_mons_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue201\uf001"
+    },
+    "hud_slot_mons_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue202\uf001"
+    },
+    "hud_slot_mons_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue203\uf001"
+    },
+    "hud_slot_mons_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue204\uf001"
+    },
+    "hud_slot_mons_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue205\uf001"
+    },
+    "hud_slot_mons_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue206\uf001"
+    },
+    "hud_slot_mons_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue207\uf001"
+    },
+    "hud_slot_mons_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue208\uf001"
+    },
+    "hud_slot_mons_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue209\uf001"
+    },
+    "hud_slot_mons_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue20a\uf001"
+    },
+    "hud_slot_mons_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue20b\uf001"
+    },
+    "hud_slot_mons_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue20c\uf001"
+    },
+    "hud_slot_mons_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue20d\uf001"
+    },
+    "hud_slot_mons_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue20e\uf001"
+    },
+    "hud_slot_mons_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue20f\uf001"
+    },
+    "hud_slot_mons_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue210\uf001"
+    },
+    "hud_name_mons": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue211\uf000\ue212\uf001",
+      "ink": 50
+    },
+    "hud_slot_terra_motus_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue213\uf001"
+    },
+    "hud_slot_terra_motus_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue214\uf001"
+    },
+    "hud_slot_terra_motus_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue215\uf001"
+    },
+    "hud_slot_terra_motus_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue216\uf001"
+    },
+    "hud_slot_terra_motus_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue217\uf001"
+    },
+    "hud_slot_terra_motus_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue218\uf001"
+    },
+    "hud_slot_terra_motus_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue219\uf001"
+    },
+    "hud_slot_terra_motus_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue21a\uf001"
+    },
+    "hud_slot_terra_motus_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue21b\uf001"
+    },
+    "hud_slot_terra_motus_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue21c\uf001"
+    },
+    "hud_slot_terra_motus_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue21d\uf001"
+    },
+    "hud_slot_terra_motus_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue21e\uf001"
+    },
+    "hud_slot_terra_motus_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue21f\uf001"
+    },
+    "hud_slot_terra_motus_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue220\uf001"
+    },
+    "hud_slot_terra_motus_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue221\uf001"
+    },
+    "hud_slot_terra_motus_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue222\uf001"
+    },
+    "hud_slot_terra_motus_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue223\uf001"
+    },
+    "hud_slot_terra_motus_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue224\uf001"
+    },
+    "hud_slot_terra_motus_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue225\uf001"
+    },
+    "hud_slot_terra_motus_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue226\uf001"
+    },
+    "hud_slot_terra_motus_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue227\uf001"
+    },
+    "hud_slot_terra_motus_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue228\uf001"
+    },
+    "hud_slot_terra_motus_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue229\uf001"
+    },
+    "hud_slot_terra_motus_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue22a\uf001"
+    },
+    "hud_slot_terra_motus_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue22b\uf001"
+    },
+    "hud_slot_terra_motus_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue22c\uf001"
+    },
+    "hud_slot_terra_motus_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue22d\uf001"
+    },
+    "hud_slot_terra_motus_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue22e\uf001"
+    },
+    "hud_slot_terra_motus_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue22f\uf001"
+    },
+    "hud_slot_terra_motus_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue230\uf001"
+    },
+    "hud_slot_terra_motus_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue231\uf001"
+    },
+    "hud_slot_terra_motus_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue232\uf001"
+    },
+    "hud_slot_terra_motus_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue233\uf001"
+    },
+    "hud_slot_terra_motus_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue234\uf001"
+    },
+    "hud_name_terra_motus": {
+      "cols": 4,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue235\uf000\ue236\uf000\ue237\uf000\ue238\uf001",
+      "ink": 118
+    },
+    "hud_slot_scintilla_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue239\uf001"
+    },
+    "hud_slot_scintilla_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue23a\uf001"
+    },
+    "hud_slot_scintilla_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue23b\uf001"
+    },
+    "hud_slot_scintilla_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue23c\uf001"
+    },
+    "hud_slot_scintilla_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue23d\uf001"
+    },
+    "hud_slot_scintilla_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue23e\uf001"
+    },
+    "hud_slot_scintilla_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue23f\uf001"
+    },
+    "hud_slot_scintilla_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue240\uf001"
+    },
+    "hud_slot_scintilla_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue241\uf001"
+    },
+    "hud_slot_scintilla_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue242\uf001"
+    },
+    "hud_slot_scintilla_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue243\uf001"
+    },
+    "hud_slot_scintilla_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue244\uf001"
+    },
+    "hud_slot_scintilla_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue245\uf001"
+    },
+    "hud_slot_scintilla_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue246\uf001"
+    },
+    "hud_slot_scintilla_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue247\uf001"
+    },
+    "hud_slot_scintilla_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue248\uf001"
+    },
+    "hud_slot_scintilla_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue249\uf001"
+    },
+    "hud_slot_scintilla_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue24a\uf001"
+    },
+    "hud_slot_scintilla_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue24b\uf001"
+    },
+    "hud_slot_scintilla_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue24c\uf001"
+    },
+    "hud_slot_scintilla_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue24d\uf001"
+    },
+    "hud_slot_scintilla_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue24e\uf001"
+    },
+    "hud_slot_scintilla_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue24f\uf001"
+    },
+    "hud_slot_scintilla_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue250\uf001"
+    },
+    "hud_slot_scintilla_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue251\uf001"
+    },
+    "hud_slot_scintilla_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue252\uf001"
+    },
+    "hud_slot_scintilla_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue253\uf001"
+    },
+    "hud_slot_scintilla_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue254\uf001"
+    },
+    "hud_slot_scintilla_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue255\uf001"
+    },
+    "hud_slot_scintilla_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue256\uf001"
+    },
+    "hud_slot_scintilla_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue257\uf001"
+    },
+    "hud_slot_scintilla_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue258\uf001"
+    },
+    "hud_slot_scintilla_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue259\uf001"
+    },
+    "hud_slot_scintilla_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue25a\uf001"
+    },
+    "hud_name_scintilla": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue25b\uf000\ue25c\uf000\ue25d\uf001",
+      "ink": 91
+    },
+    "hud_slot_fulgur_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue25e\uf001"
+    },
+    "hud_slot_fulgur_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue25f\uf001"
+    },
+    "hud_slot_fulgur_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue260\uf001"
+    },
+    "hud_slot_fulgur_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue261\uf001"
+    },
+    "hud_slot_fulgur_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue262\uf001"
+    },
+    "hud_slot_fulgur_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue263\uf001"
+    },
+    "hud_slot_fulgur_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue264\uf001"
+    },
+    "hud_slot_fulgur_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue265\uf001"
+    },
+    "hud_slot_fulgur_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue266\uf001"
+    },
+    "hud_slot_fulgur_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue267\uf001"
+    },
+    "hud_slot_fulgur_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue268\uf001"
+    },
+    "hud_slot_fulgur_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue269\uf001"
+    },
+    "hud_slot_fulgur_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue26a\uf001"
+    },
+    "hud_slot_fulgur_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue26b\uf001"
+    },
+    "hud_slot_fulgur_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue26c\uf001"
+    },
+    "hud_slot_fulgur_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue26d\uf001"
+    },
+    "hud_slot_fulgur_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue26e\uf001"
+    },
+    "hud_slot_fulgur_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue26f\uf001"
+    },
+    "hud_slot_fulgur_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue270\uf001"
+    },
+    "hud_slot_fulgur_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue271\uf001"
+    },
+    "hud_slot_fulgur_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue272\uf001"
+    },
+    "hud_slot_fulgur_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue273\uf001"
+    },
+    "hud_slot_fulgur_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue274\uf001"
+    },
+    "hud_slot_fulgur_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue275\uf001"
+    },
+    "hud_slot_fulgur_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue276\uf001"
+    },
+    "hud_slot_fulgur_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue277\uf001"
+    },
+    "hud_slot_fulgur_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue278\uf001"
+    },
+    "hud_slot_fulgur_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue279\uf001"
+    },
+    "hud_slot_fulgur_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue27a\uf001"
+    },
+    "hud_slot_fulgur_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue27b\uf001"
+    },
+    "hud_slot_fulgur_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue27c\uf001"
+    },
+    "hud_slot_fulgur_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue27d\uf001"
+    },
+    "hud_slot_fulgur_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue27e\uf001"
+    },
+    "hud_slot_fulgur_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue27f\uf001"
+    },
+    "hud_name_fulgur": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue280\uf000\ue281\uf001",
+      "ink": 71
+    },
+    "hud_slot_tonitrus_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue282\uf001"
+    },
+    "hud_slot_tonitrus_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue283\uf001"
+    },
+    "hud_slot_tonitrus_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue284\uf001"
+    },
+    "hud_slot_tonitrus_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue285\uf001"
+    },
+    "hud_slot_tonitrus_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue286\uf001"
+    },
+    "hud_slot_tonitrus_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue287\uf001"
+    },
+    "hud_slot_tonitrus_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue288\uf001"
+    },
+    "hud_slot_tonitrus_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue289\uf001"
+    },
+    "hud_slot_tonitrus_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue28a\uf001"
+    },
+    "hud_slot_tonitrus_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue28b\uf001"
+    },
+    "hud_slot_tonitrus_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue28c\uf001"
+    },
+    "hud_slot_tonitrus_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue28d\uf001"
+    },
+    "hud_slot_tonitrus_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue28e\uf001"
+    },
+    "hud_slot_tonitrus_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue28f\uf001"
+    },
+    "hud_slot_tonitrus_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue290\uf001"
+    },
+    "hud_slot_tonitrus_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue291\uf001"
+    },
+    "hud_slot_tonitrus_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue292\uf001"
+    },
+    "hud_slot_tonitrus_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue293\uf001"
+    },
+    "hud_slot_tonitrus_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue294\uf001"
+    },
+    "hud_slot_tonitrus_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue295\uf001"
+    },
+    "hud_slot_tonitrus_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue296\uf001"
+    },
+    "hud_slot_tonitrus_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue297\uf001"
+    },
+    "hud_slot_tonitrus_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue298\uf001"
+    },
+    "hud_slot_tonitrus_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue299\uf001"
+    },
+    "hud_slot_tonitrus_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue29a\uf001"
+    },
+    "hud_slot_tonitrus_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue29b\uf001"
+    },
+    "hud_slot_tonitrus_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue29c\uf001"
+    },
+    "hud_slot_tonitrus_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue29d\uf001"
+    },
+    "hud_slot_tonitrus_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue29e\uf001"
+    },
+    "hud_slot_tonitrus_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue29f\uf001"
+    },
+    "hud_slot_tonitrus_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2a0\uf001"
+    },
+    "hud_slot_tonitrus_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2a1\uf001"
+    },
+    "hud_slot_tonitrus_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2a2\uf001"
+    },
+    "hud_slot_tonitrus_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2a3\uf001"
+    },
+    "hud_name_tonitrus": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue2a4\uf000\ue2a5\uf000\ue2a6\uf001",
+      "ink": 112
+    },
+    "hud_slot_volturna_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2a7\uf001"
+    },
+    "hud_slot_volturna_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2a8\uf001"
+    },
+    "hud_slot_volturna_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2a9\uf001"
+    },
+    "hud_slot_volturna_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2aa\uf001"
+    },
+    "hud_slot_volturna_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2ab\uf001"
+    },
+    "hud_slot_volturna_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2ac\uf001"
+    },
+    "hud_slot_volturna_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2ad\uf001"
+    },
+    "hud_slot_volturna_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2ae\uf001"
+    },
+    "hud_slot_volturna_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2af\uf001"
+    },
+    "hud_slot_volturna_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2b0\uf001"
+    },
+    "hud_slot_volturna_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2b1\uf001"
+    },
+    "hud_slot_volturna_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2b2\uf001"
+    },
+    "hud_slot_volturna_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2b3\uf001"
+    },
+    "hud_slot_volturna_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2b4\uf001"
+    },
+    "hud_slot_volturna_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2b5\uf001"
+    },
+    "hud_slot_volturna_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2b6\uf001"
+    },
+    "hud_slot_volturna_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2b7\uf001"
+    },
+    "hud_slot_volturna_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2b8\uf001"
+    },
+    "hud_slot_volturna_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2b9\uf001"
+    },
+    "hud_slot_volturna_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2ba\uf001"
+    },
+    "hud_slot_volturna_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2bb\uf001"
+    },
+    "hud_slot_volturna_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2bc\uf001"
+    },
+    "hud_slot_volturna_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2bd\uf001"
+    },
+    "hud_slot_volturna_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2be\uf001"
+    },
+    "hud_slot_volturna_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2bf\uf001"
+    },
+    "hud_slot_volturna_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2c0\uf001"
+    },
+    "hud_slot_volturna_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2c1\uf001"
+    },
+    "hud_slot_volturna_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2c2\uf001"
+    },
+    "hud_slot_volturna_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2c3\uf001"
+    },
+    "hud_slot_volturna_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2c4\uf001"
+    },
+    "hud_slot_volturna_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2c5\uf001"
+    },
+    "hud_slot_volturna_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2c6\uf001"
+    },
+    "hud_slot_volturna_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2c7\uf001"
+    },
+    "hud_slot_volturna_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2c8\uf001"
+    },
+    "hud_name_volturna": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue2c9\uf000\ue2ca\uf000\ue2cb\uf001",
+      "ink": 91
+    },
+    "hud_slot_umbra_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2cc\uf001"
+    },
+    "hud_slot_umbra_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2cd\uf001"
+    },
+    "hud_slot_umbra_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2ce\uf001"
+    },
+    "hud_slot_umbra_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2cf\uf001"
+    },
+    "hud_slot_umbra_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2d0\uf001"
+    },
+    "hud_slot_umbra_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2d1\uf001"
+    },
+    "hud_slot_umbra_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2d2\uf001"
+    },
+    "hud_slot_umbra_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2d3\uf001"
+    },
+    "hud_slot_umbra_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2d4\uf001"
+    },
+    "hud_slot_umbra_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2d5\uf001"
+    },
+    "hud_slot_umbra_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2d6\uf001"
+    },
+    "hud_slot_umbra_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2d7\uf001"
+    },
+    "hud_slot_umbra_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2d8\uf001"
+    },
+    "hud_slot_umbra_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2d9\uf001"
+    },
+    "hud_slot_umbra_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2da\uf001"
+    },
+    "hud_slot_umbra_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2db\uf001"
+    },
+    "hud_slot_umbra_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2dc\uf001"
+    },
+    "hud_slot_umbra_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2dd\uf001"
+    },
+    "hud_slot_umbra_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2de\uf001"
+    },
+    "hud_slot_umbra_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2df\uf001"
+    },
+    "hud_slot_umbra_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2e0\uf001"
+    },
+    "hud_slot_umbra_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2e1\uf001"
+    },
+    "hud_slot_umbra_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2e2\uf001"
+    },
+    "hud_slot_umbra_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2e3\uf001"
+    },
+    "hud_slot_umbra_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2e4\uf001"
+    },
+    "hud_slot_umbra_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2e5\uf001"
+    },
+    "hud_slot_umbra_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2e6\uf001"
+    },
+    "hud_slot_umbra_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2e7\uf001"
+    },
+    "hud_slot_umbra_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2e8\uf001"
+    },
+    "hud_slot_umbra_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2e9\uf001"
+    },
+    "hud_slot_umbra_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2ea\uf001"
+    },
+    "hud_slot_umbra_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2eb\uf001"
+    },
+    "hud_slot_umbra_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2ec\uf001"
+    },
+    "hud_slot_umbra_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2ed\uf001"
+    },
+    "hud_name_umbra": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue2ee\uf000\ue2ef\uf001",
+      "ink": 71
+    },
+    "hud_slot_nox_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2f0\uf001"
+    },
+    "hud_slot_nox_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2f1\uf001"
+    },
+    "hud_slot_nox_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2f2\uf001"
+    },
+    "hud_slot_nox_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2f3\uf001"
+    },
+    "hud_slot_nox_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2f4\uf001"
+    },
+    "hud_slot_nox_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2f5\uf001"
+    },
+    "hud_slot_nox_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2f6\uf001"
+    },
+    "hud_slot_nox_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2f7\uf001"
+    },
+    "hud_slot_nox_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2f8\uf001"
+    },
+    "hud_slot_nox_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2f9\uf001"
+    },
+    "hud_slot_nox_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2fa\uf001"
+    },
+    "hud_slot_nox_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2fb\uf001"
+    },
+    "hud_slot_nox_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2fc\uf001"
+    },
+    "hud_slot_nox_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2fd\uf001"
+    },
+    "hud_slot_nox_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2fe\uf001"
+    },
+    "hud_slot_nox_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue2ff\uf001"
+    },
+    "hud_slot_nox_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue300\uf001"
+    },
+    "hud_slot_nox_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue301\uf001"
+    },
+    "hud_slot_nox_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue302\uf001"
+    },
+    "hud_slot_nox_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue303\uf001"
+    },
+    "hud_slot_nox_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue304\uf001"
+    },
+    "hud_slot_nox_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue305\uf001"
+    },
+    "hud_slot_nox_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue306\uf001"
+    },
+    "hud_slot_nox_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue307\uf001"
+    },
+    "hud_slot_nox_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue308\uf001"
+    },
+    "hud_slot_nox_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue309\uf001"
+    },
+    "hud_slot_nox_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue30a\uf001"
+    },
+    "hud_slot_nox_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue30b\uf001"
+    },
+    "hud_slot_nox_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue30c\uf001"
+    },
+    "hud_slot_nox_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue30d\uf001"
+    },
+    "hud_slot_nox_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue30e\uf001"
+    },
+    "hud_slot_nox_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue30f\uf001"
+    },
+    "hud_slot_nox_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue310\uf001"
+    },
+    "hud_slot_nox_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue311\uf001"
+    },
+    "hud_name_nox": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue312\uf000\ue313\uf001",
+      "ink": 50
+    },
+    "hud_slot_vinculum_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue314\uf001"
+    },
+    "hud_slot_vinculum_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue315\uf001"
+    },
+    "hud_slot_vinculum_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue316\uf001"
+    },
+    "hud_slot_vinculum_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue317\uf001"
+    },
+    "hud_slot_vinculum_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue318\uf001"
+    },
+    "hud_slot_vinculum_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue319\uf001"
+    },
+    "hud_slot_vinculum_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue31a\uf001"
+    },
+    "hud_slot_vinculum_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue31b\uf001"
+    },
+    "hud_slot_vinculum_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue31c\uf001"
+    },
+    "hud_slot_vinculum_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue31d\uf001"
+    },
+    "hud_slot_vinculum_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue31e\uf001"
+    },
+    "hud_slot_vinculum_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue31f\uf001"
+    },
+    "hud_slot_vinculum_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue320\uf001"
+    },
+    "hud_slot_vinculum_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue321\uf001"
+    },
+    "hud_slot_vinculum_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue322\uf001"
+    },
+    "hud_slot_vinculum_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue323\uf001"
+    },
+    "hud_slot_vinculum_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue324\uf001"
+    },
+    "hud_slot_vinculum_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue325\uf001"
+    },
+    "hud_slot_vinculum_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue326\uf001"
+    },
+    "hud_slot_vinculum_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue327\uf001"
+    },
+    "hud_slot_vinculum_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue328\uf001"
+    },
+    "hud_slot_vinculum_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue329\uf001"
+    },
+    "hud_slot_vinculum_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue32a\uf001"
+    },
+    "hud_slot_vinculum_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue32b\uf001"
+    },
+    "hud_slot_vinculum_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue32c\uf001"
+    },
+    "hud_slot_vinculum_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue32d\uf001"
+    },
+    "hud_slot_vinculum_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue32e\uf001"
+    },
+    "hud_slot_vinculum_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue32f\uf001"
+    },
+    "hud_slot_vinculum_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue330\uf001"
+    },
+    "hud_slot_vinculum_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue331\uf001"
+    },
+    "hud_slot_vinculum_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue332\uf001"
+    },
+    "hud_slot_vinculum_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue333\uf001"
+    },
+    "hud_slot_vinculum_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue334\uf001"
+    },
+    "hud_slot_vinculum_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue335\uf001"
+    },
+    "hud_name_vinculum": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue336\uf000\ue337\uf001",
+      "ink": 71
+    },
+    "hud_slot_abyssus_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue338\uf001"
+    },
+    "hud_slot_abyssus_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue339\uf001"
+    },
+    "hud_slot_abyssus_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue33a\uf001"
+    },
+    "hud_slot_abyssus_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue33b\uf001"
+    },
+    "hud_slot_abyssus_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue33c\uf001"
+    },
+    "hud_slot_abyssus_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue33d\uf001"
+    },
+    "hud_slot_abyssus_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue33e\uf001"
+    },
+    "hud_slot_abyssus_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue33f\uf001"
+    },
+    "hud_slot_abyssus_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue340\uf001"
+    },
+    "hud_slot_abyssus_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue341\uf001"
+    },
+    "hud_slot_abyssus_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue342\uf001"
+    },
+    "hud_slot_abyssus_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue343\uf001"
+    },
+    "hud_slot_abyssus_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue344\uf001"
+    },
+    "hud_slot_abyssus_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue345\uf001"
+    },
+    "hud_slot_abyssus_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue346\uf001"
+    },
+    "hud_slot_abyssus_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue347\uf001"
+    },
+    "hud_slot_abyssus_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue348\uf001"
+    },
+    "hud_slot_abyssus_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue349\uf001"
+    },
+    "hud_slot_abyssus_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue34a\uf001"
+    },
+    "hud_slot_abyssus_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue34b\uf001"
+    },
+    "hud_slot_abyssus_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue34c\uf001"
+    },
+    "hud_slot_abyssus_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue34d\uf001"
+    },
+    "hud_slot_abyssus_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue34e\uf001"
+    },
+    "hud_slot_abyssus_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue34f\uf001"
+    },
+    "hud_slot_abyssus_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue350\uf001"
+    },
+    "hud_slot_abyssus_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue351\uf001"
+    },
+    "hud_slot_abyssus_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue352\uf001"
+    },
+    "hud_slot_abyssus_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue353\uf001"
+    },
+    "hud_slot_abyssus_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue354\uf001"
+    },
+    "hud_slot_abyssus_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue355\uf001"
+    },
+    "hud_slot_abyssus_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue356\uf001"
+    },
+    "hud_slot_abyssus_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue357\uf001"
+    },
+    "hud_slot_abyssus_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue358\uf001"
+    },
+    "hud_slot_abyssus_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue359\uf001"
+    },
+    "hud_name_abyssus": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue35a\uf000\ue35b\uf000\ue35c\uf001",
+      "ink": 91
+    },
+    "hud_slot_sanatio_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue35d\uf001"
+    },
+    "hud_slot_sanatio_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue35e\uf001"
+    },
+    "hud_slot_sanatio_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue35f\uf001"
+    },
+    "hud_slot_sanatio_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue360\uf001"
+    },
+    "hud_slot_sanatio_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue361\uf001"
+    },
+    "hud_slot_sanatio_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue362\uf001"
+    },
+    "hud_slot_sanatio_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue363\uf001"
+    },
+    "hud_slot_sanatio_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue364\uf001"
+    },
+    "hud_slot_sanatio_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue365\uf001"
+    },
+    "hud_slot_sanatio_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue366\uf001"
+    },
+    "hud_slot_sanatio_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue367\uf001"
+    },
+    "hud_slot_sanatio_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue368\uf001"
+    },
+    "hud_slot_sanatio_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue369\uf001"
+    },
+    "hud_slot_sanatio_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue36a\uf001"
+    },
+    "hud_slot_sanatio_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue36b\uf001"
+    },
+    "hud_slot_sanatio_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue36c\uf001"
+    },
+    "hud_slot_sanatio_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue36d\uf001"
+    },
+    "hud_slot_sanatio_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue36e\uf001"
+    },
+    "hud_slot_sanatio_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue36f\uf001"
+    },
+    "hud_slot_sanatio_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue370\uf001"
+    },
+    "hud_slot_sanatio_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue371\uf001"
+    },
+    "hud_slot_sanatio_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue372\uf001"
+    },
+    "hud_slot_sanatio_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue373\uf001"
+    },
+    "hud_slot_sanatio_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue374\uf001"
+    },
+    "hud_slot_sanatio_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue375\uf001"
+    },
+    "hud_slot_sanatio_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue376\uf001"
+    },
+    "hud_slot_sanatio_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue377\uf001"
+    },
+    "hud_slot_sanatio_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue378\uf001"
+    },
+    "hud_slot_sanatio_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue379\uf001"
+    },
+    "hud_slot_sanatio_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue37a\uf001"
+    },
+    "hud_slot_sanatio_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue37b\uf001"
+    },
+    "hud_slot_sanatio_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue37c\uf001"
+    },
+    "hud_slot_sanatio_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue37d\uf001"
+    },
+    "hud_slot_sanatio_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue37e\uf001"
+    },
+    "hud_name_sanatio": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue37f\uf000\ue380\uf000\ue381\uf001",
+      "ink": 91
+    },
+    "hud_slot_aegis_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue382\uf001"
+    },
+    "hud_slot_aegis_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue383\uf001"
+    },
+    "hud_slot_aegis_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue384\uf001"
+    },
+    "hud_slot_aegis_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue385\uf001"
+    },
+    "hud_slot_aegis_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue386\uf001"
+    },
+    "hud_slot_aegis_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue387\uf001"
+    },
+    "hud_slot_aegis_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue388\uf001"
+    },
+    "hud_slot_aegis_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue389\uf001"
+    },
+    "hud_slot_aegis_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue38a\uf001"
+    },
+    "hud_slot_aegis_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue38b\uf001"
+    },
+    "hud_slot_aegis_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue38c\uf001"
+    },
+    "hud_slot_aegis_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue38d\uf001"
+    },
+    "hud_slot_aegis_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue38e\uf001"
+    },
+    "hud_slot_aegis_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue38f\uf001"
+    },
+    "hud_slot_aegis_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue390\uf001"
+    },
+    "hud_slot_aegis_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue391\uf001"
+    },
+    "hud_slot_aegis_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue392\uf001"
+    },
+    "hud_slot_aegis_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue393\uf001"
+    },
+    "hud_slot_aegis_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue394\uf001"
+    },
+    "hud_slot_aegis_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue395\uf001"
+    },
+    "hud_slot_aegis_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue396\uf001"
+    },
+    "hud_slot_aegis_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue397\uf001"
+    },
+    "hud_slot_aegis_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue398\uf001"
+    },
+    "hud_slot_aegis_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue399\uf001"
+    },
+    "hud_slot_aegis_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue39a\uf001"
+    },
+    "hud_slot_aegis_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue39b\uf001"
+    },
+    "hud_slot_aegis_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue39c\uf001"
+    },
+    "hud_slot_aegis_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue39d\uf001"
+    },
+    "hud_slot_aegis_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue39e\uf001"
+    },
+    "hud_slot_aegis_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue39f\uf001"
+    },
+    "hud_slot_aegis_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3a0\uf001"
+    },
+    "hud_slot_aegis_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3a1\uf001"
+    },
+    "hud_slot_aegis_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3a2\uf001"
+    },
+    "hud_slot_aegis_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3a3\uf001"
+    },
+    "hud_name_aegis": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue3a4\uf000\ue3a5\uf000\ue3a6\uf001",
+      "ink": 91
+    },
+    "hud_slot_sanctuarium_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3a7\uf001"
+    },
+    "hud_slot_sanctuarium_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3a8\uf001"
+    },
+    "hud_slot_sanctuarium_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3a9\uf001"
+    },
+    "hud_slot_sanctuarium_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3aa\uf001"
+    },
+    "hud_slot_sanctuarium_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3ab\uf001"
+    },
+    "hud_slot_sanctuarium_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3ac\uf001"
+    },
+    "hud_slot_sanctuarium_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3ad\uf001"
+    },
+    "hud_slot_sanctuarium_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3ae\uf001"
+    },
+    "hud_slot_sanctuarium_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3af\uf001"
+    },
+    "hud_slot_sanctuarium_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3b0\uf001"
+    },
+    "hud_slot_sanctuarium_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3b1\uf001"
+    },
+    "hud_slot_sanctuarium_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3b2\uf001"
+    },
+    "hud_slot_sanctuarium_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3b3\uf001"
+    },
+    "hud_slot_sanctuarium_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3b4\uf001"
+    },
+    "hud_slot_sanctuarium_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3b5\uf001"
+    },
+    "hud_slot_sanctuarium_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3b6\uf001"
+    },
+    "hud_slot_sanctuarium_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3b7\uf001"
+    },
+    "hud_slot_sanctuarium_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3b8\uf001"
+    },
+    "hud_slot_sanctuarium_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3b9\uf001"
+    },
+    "hud_slot_sanctuarium_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3ba\uf001"
+    },
+    "hud_slot_sanctuarium_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3bb\uf001"
+    },
+    "hud_slot_sanctuarium_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3bc\uf001"
+    },
+    "hud_slot_sanctuarium_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3bd\uf001"
+    },
+    "hud_slot_sanctuarium_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3be\uf001"
+    },
+    "hud_slot_sanctuarium_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3bf\uf001"
+    },
+    "hud_slot_sanctuarium_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3c0\uf001"
+    },
+    "hud_slot_sanctuarium_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3c1\uf001"
+    },
+    "hud_slot_sanctuarium_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3c2\uf001"
+    },
+    "hud_slot_sanctuarium_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3c3\uf001"
+    },
+    "hud_slot_sanctuarium_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3c4\uf001"
+    },
+    "hud_slot_sanctuarium_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3c5\uf001"
+    },
+    "hud_slot_sanctuarium_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3c6\uf001"
+    },
+    "hud_slot_sanctuarium_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3c7\uf001"
+    },
+    "hud_slot_sanctuarium_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3c8\uf001"
+    },
+    "hud_name_sanctuarium": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue3c9\uf000\ue3ca\uf000\ue3cb\uf001",
+      "ink": 112
+    },
+    "hud_slot_lux_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3cc\uf001"
+    },
+    "hud_slot_lux_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3cd\uf001"
+    },
+    "hud_slot_lux_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3ce\uf001"
+    },
+    "hud_slot_lux_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3cf\uf001"
+    },
+    "hud_slot_lux_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3d0\uf001"
+    },
+    "hud_slot_lux_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3d1\uf001"
+    },
+    "hud_slot_lux_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3d2\uf001"
+    },
+    "hud_slot_lux_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3d3\uf001"
+    },
+    "hud_slot_lux_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3d4\uf001"
+    },
+    "hud_slot_lux_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3d5\uf001"
+    },
+    "hud_slot_lux_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3d6\uf001"
+    },
+    "hud_slot_lux_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3d7\uf001"
+    },
+    "hud_slot_lux_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3d8\uf001"
+    },
+    "hud_slot_lux_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3d9\uf001"
+    },
+    "hud_slot_lux_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3da\uf001"
+    },
+    "hud_slot_lux_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3db\uf001"
+    },
+    "hud_slot_lux_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3dc\uf001"
+    },
+    "hud_slot_lux_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3dd\uf001"
+    },
+    "hud_slot_lux_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3de\uf001"
+    },
+    "hud_slot_lux_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3df\uf001"
+    },
+    "hud_slot_lux_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3e0\uf001"
+    },
+    "hud_slot_lux_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3e1\uf001"
+    },
+    "hud_slot_lux_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3e2\uf001"
+    },
+    "hud_slot_lux_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3e3\uf001"
+    },
+    "hud_slot_lux_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3e4\uf001"
+    },
+    "hud_slot_lux_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3e5\uf001"
+    },
+    "hud_slot_lux_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3e6\uf001"
+    },
+    "hud_slot_lux_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3e7\uf001"
+    },
+    "hud_slot_lux_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3e8\uf001"
+    },
+    "hud_slot_lux_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3e9\uf001"
+    },
+    "hud_slot_lux_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3ea\uf001"
+    },
+    "hud_slot_lux_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3eb\uf001"
+    },
+    "hud_slot_lux_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3ec\uf001"
+    },
+    "hud_slot_lux_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3ed\uf001"
+    },
+    "hud_name_lux": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue3ee\uf000\ue3ef\uf001",
+      "ink": 50
+    },
+    "hud_slot_cineres_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3f0\uf001"
+    },
+    "hud_slot_cineres_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3f1\uf001"
+    },
+    "hud_slot_cineres_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3f2\uf001"
+    },
+    "hud_slot_cineres_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3f3\uf001"
+    },
+    "hud_slot_cineres_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3f4\uf001"
+    },
+    "hud_slot_cineres_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3f5\uf001"
+    },
+    "hud_slot_cineres_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3f6\uf001"
+    },
+    "hud_slot_cineres_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3f7\uf001"
+    },
+    "hud_slot_cineres_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3f8\uf001"
+    },
+    "hud_slot_cineres_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3f9\uf001"
+    },
+    "hud_slot_cineres_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3fa\uf001"
+    },
+    "hud_slot_cineres_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3fb\uf001"
+    },
+    "hud_slot_cineres_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3fc\uf001"
+    },
+    "hud_slot_cineres_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3fd\uf001"
+    },
+    "hud_slot_cineres_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3fe\uf001"
+    },
+    "hud_slot_cineres_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue3ff\uf001"
+    },
+    "hud_slot_cineres_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue400\uf001"
+    },
+    "hud_slot_cineres_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue401\uf001"
+    },
+    "hud_slot_cineres_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue402\uf001"
+    },
+    "hud_slot_cineres_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue403\uf001"
+    },
+    "hud_slot_cineres_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue404\uf001"
+    },
+    "hud_slot_cineres_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue405\uf001"
+    },
+    "hud_slot_cineres_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue406\uf001"
+    },
+    "hud_slot_cineres_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue407\uf001"
+    },
+    "hud_slot_cineres_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue408\uf001"
+    },
+    "hud_slot_cineres_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue409\uf001"
+    },
+    "hud_slot_cineres_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue40a\uf001"
+    },
+    "hud_slot_cineres_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue40b\uf001"
+    },
+    "hud_slot_cineres_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue40c\uf001"
+    },
+    "hud_slot_cineres_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue40d\uf001"
+    },
+    "hud_slot_cineres_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue40e\uf001"
+    },
+    "hud_slot_cineres_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue40f\uf001"
+    },
+    "hud_slot_cineres_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue410\uf001"
+    },
+    "hud_slot_cineres_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue411\uf001"
+    },
+    "hud_name_cineres": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue412\uf000\ue413\uf000\ue414\uf001",
+      "ink": 91
+    },
+    "hud_slot_fornax_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue415\uf001"
+    },
+    "hud_slot_fornax_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue416\uf001"
+    },
+    "hud_slot_fornax_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue417\uf001"
+    },
+    "hud_slot_fornax_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue418\uf001"
+    },
+    "hud_slot_fornax_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue419\uf001"
+    },
+    "hud_slot_fornax_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue41a\uf001"
+    },
+    "hud_slot_fornax_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue41b\uf001"
+    },
+    "hud_slot_fornax_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue41c\uf001"
+    },
+    "hud_slot_fornax_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue41d\uf001"
+    },
+    "hud_slot_fornax_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue41e\uf001"
+    },
+    "hud_slot_fornax_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue41f\uf001"
+    },
+    "hud_slot_fornax_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue420\uf001"
+    },
+    "hud_slot_fornax_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue421\uf001"
+    },
+    "hud_slot_fornax_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue422\uf001"
+    },
+    "hud_slot_fornax_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue423\uf001"
+    },
+    "hud_slot_fornax_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue424\uf001"
+    },
+    "hud_slot_fornax_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue425\uf001"
+    },
+    "hud_slot_fornax_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue426\uf001"
+    },
+    "hud_slot_fornax_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue427\uf001"
+    },
+    "hud_slot_fornax_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue428\uf001"
+    },
+    "hud_slot_fornax_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue429\uf001"
+    },
+    "hud_slot_fornax_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue42a\uf001"
+    },
+    "hud_slot_fornax_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue42b\uf001"
+    },
+    "hud_slot_fornax_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue42c\uf001"
+    },
+    "hud_slot_fornax_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue42d\uf001"
+    },
+    "hud_slot_fornax_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue42e\uf001"
+    },
+    "hud_slot_fornax_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue42f\uf001"
+    },
+    "hud_slot_fornax_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue430\uf001"
+    },
+    "hud_slot_fornax_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue431\uf001"
+    },
+    "hud_slot_fornax_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue432\uf001"
+    },
+    "hud_slot_fornax_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue433\uf001"
+    },
+    "hud_slot_fornax_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue434\uf001"
+    },
+    "hud_slot_fornax_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue435\uf001"
+    },
+    "hud_slot_fornax_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue436\uf001"
+    },
+    "hud_name_fornax": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue437\uf000\ue438\uf000\ue439\uf001",
+      "ink": 91
+    },
+    "hud_slot_gelu_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue43a\uf001"
+    },
+    "hud_slot_gelu_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue43b\uf001"
+    },
+    "hud_slot_gelu_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue43c\uf001"
+    },
+    "hud_slot_gelu_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue43d\uf001"
+    },
+    "hud_slot_gelu_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue43e\uf001"
+    },
+    "hud_slot_gelu_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue43f\uf001"
+    },
+    "hud_slot_gelu_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue440\uf001"
+    },
+    "hud_slot_gelu_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue441\uf001"
+    },
+    "hud_slot_gelu_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue442\uf001"
+    },
+    "hud_slot_gelu_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue443\uf001"
+    },
+    "hud_slot_gelu_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue444\uf001"
+    },
+    "hud_slot_gelu_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue445\uf001"
+    },
+    "hud_slot_gelu_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue446\uf001"
+    },
+    "hud_slot_gelu_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue447\uf001"
+    },
+    "hud_slot_gelu_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue448\uf001"
+    },
+    "hud_slot_gelu_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue449\uf001"
+    },
+    "hud_slot_gelu_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue44a\uf001"
+    },
+    "hud_slot_gelu_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue44b\uf001"
+    },
+    "hud_slot_gelu_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue44c\uf001"
+    },
+    "hud_slot_gelu_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue44d\uf001"
+    },
+    "hud_slot_gelu_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue44e\uf001"
+    },
+    "hud_slot_gelu_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue44f\uf001"
+    },
+    "hud_slot_gelu_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue450\uf001"
+    },
+    "hud_slot_gelu_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue451\uf001"
+    },
+    "hud_slot_gelu_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue452\uf001"
+    },
+    "hud_slot_gelu_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue453\uf001"
+    },
+    "hud_slot_gelu_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue454\uf001"
+    },
+    "hud_slot_gelu_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue455\uf001"
+    },
+    "hud_slot_gelu_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue456\uf001"
+    },
+    "hud_slot_gelu_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue457\uf001"
+    },
+    "hud_slot_gelu_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue458\uf001"
+    },
+    "hud_slot_gelu_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue459\uf001"
+    },
+    "hud_slot_gelu_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue45a\uf001"
+    },
+    "hud_slot_gelu_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue45b\uf001"
+    },
+    "hud_name_gelu": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue45c\uf000\ue45d\uf001",
+      "ink": 50
+    },
+    "hud_slot_speculum_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue45e\uf001"
+    },
+    "hud_slot_speculum_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue45f\uf001"
+    },
+    "hud_slot_speculum_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue460\uf001"
+    },
+    "hud_slot_speculum_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue461\uf001"
+    },
+    "hud_slot_speculum_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue462\uf001"
+    },
+    "hud_slot_speculum_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue463\uf001"
+    },
+    "hud_slot_speculum_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue464\uf001"
+    },
+    "hud_slot_speculum_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue465\uf001"
+    },
+    "hud_slot_speculum_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue466\uf001"
+    },
+    "hud_slot_speculum_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue467\uf001"
+    },
+    "hud_slot_speculum_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue468\uf001"
+    },
+    "hud_slot_speculum_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue469\uf001"
+    },
+    "hud_slot_speculum_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue46a\uf001"
+    },
+    "hud_slot_speculum_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue46b\uf001"
+    },
+    "hud_slot_speculum_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue46c\uf001"
+    },
+    "hud_slot_speculum_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue46d\uf001"
+    },
+    "hud_slot_speculum_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue46e\uf001"
+    },
+    "hud_slot_speculum_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue46f\uf001"
+    },
+    "hud_slot_speculum_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue470\uf001"
+    },
+    "hud_slot_speculum_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue471\uf001"
+    },
+    "hud_slot_speculum_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue472\uf001"
+    },
+    "hud_slot_speculum_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue473\uf001"
+    },
+    "hud_slot_speculum_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue474\uf001"
+    },
+    "hud_slot_speculum_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue475\uf001"
+    },
+    "hud_slot_speculum_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue476\uf001"
+    },
+    "hud_slot_speculum_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue477\uf001"
+    },
+    "hud_slot_speculum_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue478\uf001"
+    },
+    "hud_slot_speculum_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue479\uf001"
+    },
+    "hud_slot_speculum_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue47a\uf001"
+    },
+    "hud_slot_speculum_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue47b\uf001"
+    },
+    "hud_slot_speculum_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue47c\uf001"
+    },
+    "hud_slot_speculum_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue47d\uf001"
+    },
+    "hud_slot_speculum_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue47e\uf001"
+    },
+    "hud_slot_speculum_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue47f\uf001"
+    },
+    "hud_name_speculum": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue480\uf000\ue481\uf000\ue482\uf001",
+      "ink": 91
+    },
+    "hud_slot_vallum_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue483\uf001"
+    },
+    "hud_slot_vallum_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue484\uf001"
+    },
+    "hud_slot_vallum_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue485\uf001"
+    },
+    "hud_slot_vallum_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue486\uf001"
+    },
+    "hud_slot_vallum_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue487\uf001"
+    },
+    "hud_slot_vallum_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue488\uf001"
+    },
+    "hud_slot_vallum_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue489\uf001"
+    },
+    "hud_slot_vallum_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue48a\uf001"
+    },
+    "hud_slot_vallum_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue48b\uf001"
+    },
+    "hud_slot_vallum_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue48c\uf001"
+    },
+    "hud_slot_vallum_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue48d\uf001"
+    },
+    "hud_slot_vallum_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue48e\uf001"
+    },
+    "hud_slot_vallum_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue48f\uf001"
+    },
+    "hud_slot_vallum_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue490\uf001"
+    },
+    "hud_slot_vallum_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue491\uf001"
+    },
+    "hud_slot_vallum_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue492\uf001"
+    },
+    "hud_slot_vallum_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue493\uf001"
+    },
+    "hud_slot_vallum_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue494\uf001"
+    },
+    "hud_slot_vallum_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue495\uf001"
+    },
+    "hud_slot_vallum_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue496\uf001"
+    },
+    "hud_slot_vallum_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue497\uf001"
+    },
+    "hud_slot_vallum_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue498\uf001"
+    },
+    "hud_slot_vallum_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue499\uf001"
+    },
+    "hud_slot_vallum_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue49a\uf001"
+    },
+    "hud_slot_vallum_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue49b\uf001"
+    },
+    "hud_slot_vallum_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue49c\uf001"
+    },
+    "hud_slot_vallum_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue49d\uf001"
+    },
+    "hud_slot_vallum_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue49e\uf001"
+    },
+    "hud_slot_vallum_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue49f\uf001"
+    },
+    "hud_slot_vallum_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4a0\uf001"
+    },
+    "hud_slot_vallum_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4a1\uf001"
+    },
+    "hud_slot_vallum_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4a2\uf001"
+    },
+    "hud_slot_vallum_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4a3\uf001"
+    },
+    "hud_slot_vallum_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4a4\uf001"
+    },
+    "hud_name_vallum": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue4a5\uf000\ue4a6\uf001",
+      "ink": 50
+    },
+    "hud_slot_praesidium_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4a7\uf001"
+    },
+    "hud_slot_praesidium_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4a8\uf001"
+    },
+    "hud_slot_praesidium_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4a9\uf001"
+    },
+    "hud_slot_praesidium_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4aa\uf001"
+    },
+    "hud_slot_praesidium_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4ab\uf001"
+    },
+    "hud_slot_praesidium_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4ac\uf001"
+    },
+    "hud_slot_praesidium_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4ad\uf001"
+    },
+    "hud_slot_praesidium_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4ae\uf001"
+    },
+    "hud_slot_praesidium_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4af\uf001"
+    },
+    "hud_slot_praesidium_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4b0\uf001"
+    },
+    "hud_slot_praesidium_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4b1\uf001"
+    },
+    "hud_slot_praesidium_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4b2\uf001"
+    },
+    "hud_slot_praesidium_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4b3\uf001"
+    },
+    "hud_slot_praesidium_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4b4\uf001"
+    },
+    "hud_slot_praesidium_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4b5\uf001"
+    },
+    "hud_slot_praesidium_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4b6\uf001"
+    },
+    "hud_slot_praesidium_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4b7\uf001"
+    },
+    "hud_slot_praesidium_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4b8\uf001"
+    },
+    "hud_slot_praesidium_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4b9\uf001"
+    },
+    "hud_slot_praesidium_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4ba\uf001"
+    },
+    "hud_slot_praesidium_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4bb\uf001"
+    },
+    "hud_slot_praesidium_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4bc\uf001"
+    },
+    "hud_slot_praesidium_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4bd\uf001"
+    },
+    "hud_slot_praesidium_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4be\uf001"
+    },
+    "hud_slot_praesidium_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4bf\uf001"
+    },
+    "hud_slot_praesidium_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4c0\uf001"
+    },
+    "hud_slot_praesidium_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4c1\uf001"
+    },
+    "hud_slot_praesidium_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4c2\uf001"
+    },
+    "hud_slot_praesidium_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4c3\uf001"
+    },
+    "hud_slot_praesidium_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4c4\uf001"
+    },
+    "hud_slot_praesidium_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4c5\uf001"
+    },
+    "hud_slot_praesidium_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4c6\uf001"
+    },
+    "hud_slot_praesidium_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4c7\uf001"
+    },
+    "hud_slot_praesidium_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4c8\uf001"
+    },
+    "hud_name_praesidium": {
+      "cols": 4,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue4c9\uf000\ue4ca\uf000\ue4cb\uf000\ue4cc\uf001",
+      "ink": 133
+    },
+    "hud_slot_arcus_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4cd\uf001"
+    },
+    "hud_slot_arcus_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4ce\uf001"
+    },
+    "hud_slot_arcus_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4cf\uf001"
+    },
+    "hud_slot_arcus_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4d0\uf001"
+    },
+    "hud_slot_arcus_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4d1\uf001"
+    },
+    "hud_slot_arcus_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4d2\uf001"
+    },
+    "hud_slot_arcus_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4d3\uf001"
+    },
+    "hud_slot_arcus_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4d4\uf001"
+    },
+    "hud_slot_arcus_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4d5\uf001"
+    },
+    "hud_slot_arcus_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4d6\uf001"
+    },
+    "hud_slot_arcus_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4d7\uf001"
+    },
+    "hud_slot_arcus_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4d8\uf001"
+    },
+    "hud_slot_arcus_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4d9\uf001"
+    },
+    "hud_slot_arcus_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4da\uf001"
+    },
+    "hud_slot_arcus_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4db\uf001"
+    },
+    "hud_slot_arcus_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4dc\uf001"
+    },
+    "hud_slot_arcus_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4dd\uf001"
+    },
+    "hud_slot_arcus_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4de\uf001"
+    },
+    "hud_slot_arcus_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4df\uf001"
+    },
+    "hud_slot_arcus_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4e0\uf001"
+    },
+    "hud_slot_arcus_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4e1\uf001"
+    },
+    "hud_slot_arcus_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4e2\uf001"
+    },
+    "hud_slot_arcus_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4e3\uf001"
+    },
+    "hud_slot_arcus_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4e4\uf001"
+    },
+    "hud_slot_arcus_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4e5\uf001"
+    },
+    "hud_slot_arcus_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4e6\uf001"
+    },
+    "hud_slot_arcus_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4e7\uf001"
+    },
+    "hud_slot_arcus_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4e8\uf001"
+    },
+    "hud_slot_arcus_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4e9\uf001"
+    },
+    "hud_slot_arcus_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4ea\uf001"
+    },
+    "hud_slot_arcus_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4eb\uf001"
+    },
+    "hud_slot_arcus_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4ec\uf001"
+    },
+    "hud_slot_arcus_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4ed\uf001"
+    },
+    "hud_slot_arcus_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4ee\uf001"
+    },
+    "hud_name_arcus": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue4ef\uf000\ue4f0\uf000\ue4f1\uf001",
+      "ink": 91
+    },
+    "hud_slot_fulmen_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4f2\uf001"
+    },
+    "hud_slot_fulmen_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4f3\uf001"
+    },
+    "hud_slot_fulmen_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4f4\uf001"
+    },
+    "hud_slot_fulmen_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4f5\uf001"
+    },
+    "hud_slot_fulmen_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4f6\uf001"
+    },
+    "hud_slot_fulmen_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4f7\uf001"
+    },
+    "hud_slot_fulmen_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4f8\uf001"
+    },
+    "hud_slot_fulmen_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4f9\uf001"
+    },
+    "hud_slot_fulmen_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4fa\uf001"
+    },
+    "hud_slot_fulmen_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4fb\uf001"
+    },
+    "hud_slot_fulmen_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4fc\uf001"
+    },
+    "hud_slot_fulmen_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4fd\uf001"
+    },
+    "hud_slot_fulmen_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4fe\uf001"
+    },
+    "hud_slot_fulmen_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue4ff\uf001"
+    },
+    "hud_slot_fulmen_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue500\uf001"
+    },
+    "hud_slot_fulmen_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue501\uf001"
+    },
+    "hud_slot_fulmen_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue502\uf001"
+    },
+    "hud_slot_fulmen_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue503\uf001"
+    },
+    "hud_slot_fulmen_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue504\uf001"
+    },
+    "hud_slot_fulmen_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue505\uf001"
+    },
+    "hud_slot_fulmen_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue506\uf001"
+    },
+    "hud_slot_fulmen_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue507\uf001"
+    },
+    "hud_slot_fulmen_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue508\uf001"
+    },
+    "hud_slot_fulmen_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue509\uf001"
+    },
+    "hud_slot_fulmen_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue50a\uf001"
+    },
+    "hud_slot_fulmen_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue50b\uf001"
+    },
+    "hud_slot_fulmen_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue50c\uf001"
+    },
+    "hud_slot_fulmen_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue50d\uf001"
+    },
+    "hud_slot_fulmen_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue50e\uf001"
+    },
+    "hud_slot_fulmen_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue50f\uf001"
+    },
+    "hud_slot_fulmen_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue510\uf001"
+    },
+    "hud_slot_fulmen_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue511\uf001"
+    },
+    "hud_slot_fulmen_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue512\uf001"
+    },
+    "hud_slot_fulmen_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue513\uf001"
+    },
+    "hud_name_fulmen": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue514\uf000\ue515\uf001",
+      "ink": 50
+    },
+    "hud_slot_lacuna_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue516\uf001"
+    },
+    "hud_slot_lacuna_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue517\uf001"
+    },
+    "hud_slot_lacuna_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue518\uf001"
+    },
+    "hud_slot_lacuna_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue519\uf001"
+    },
+    "hud_slot_lacuna_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue51a\uf001"
+    },
+    "hud_slot_lacuna_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue51b\uf001"
+    },
+    "hud_slot_lacuna_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue51c\uf001"
+    },
+    "hud_slot_lacuna_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue51d\uf001"
+    },
+    "hud_slot_lacuna_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue51e\uf001"
+    },
+    "hud_slot_lacuna_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue51f\uf001"
+    },
+    "hud_slot_lacuna_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue520\uf001"
+    },
+    "hud_slot_lacuna_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue521\uf001"
+    },
+    "hud_slot_lacuna_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue522\uf001"
+    },
+    "hud_slot_lacuna_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue523\uf001"
+    },
+    "hud_slot_lacuna_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue524\uf001"
+    },
+    "hud_slot_lacuna_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue525\uf001"
+    },
+    "hud_slot_lacuna_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue526\uf001"
+    },
+    "hud_slot_lacuna_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue527\uf001"
+    },
+    "hud_slot_lacuna_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue528\uf001"
+    },
+    "hud_slot_lacuna_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue529\uf001"
+    },
+    "hud_slot_lacuna_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue52a\uf001"
+    },
+    "hud_slot_lacuna_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue52b\uf001"
+    },
+    "hud_slot_lacuna_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue52c\uf001"
+    },
+    "hud_slot_lacuna_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue52d\uf001"
+    },
+    "hud_slot_lacuna_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue52e\uf001"
+    },
+    "hud_slot_lacuna_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue52f\uf001"
+    },
+    "hud_slot_lacuna_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue530\uf001"
+    },
+    "hud_slot_lacuna_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue531\uf001"
+    },
+    "hud_slot_lacuna_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue532\uf001"
+    },
+    "hud_slot_lacuna_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue533\uf001"
+    },
+    "hud_slot_lacuna_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue534\uf001"
+    },
+    "hud_slot_lacuna_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue535\uf001"
+    },
+    "hud_slot_lacuna_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue536\uf001"
+    },
+    "hud_slot_lacuna_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue537\uf001"
+    },
+    "hud_name_lacuna": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue538\uf000\ue539\uf001",
+      "ink": 71
+    },
+    "hud_slot_silentium_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue53a\uf001"
+    },
+    "hud_slot_silentium_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue53b\uf001"
+    },
+    "hud_slot_silentium_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue53c\uf001"
+    },
+    "hud_slot_silentium_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue53d\uf001"
+    },
+    "hud_slot_silentium_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue53e\uf001"
+    },
+    "hud_slot_silentium_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue53f\uf001"
+    },
+    "hud_slot_silentium_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue540\uf001"
+    },
+    "hud_slot_silentium_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue541\uf001"
+    },
+    "hud_slot_silentium_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue542\uf001"
+    },
+    "hud_slot_silentium_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue543\uf001"
+    },
+    "hud_slot_silentium_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue544\uf001"
+    },
+    "hud_slot_silentium_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue545\uf001"
+    },
+    "hud_slot_silentium_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue546\uf001"
+    },
+    "hud_slot_silentium_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue547\uf001"
+    },
+    "hud_slot_silentium_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue548\uf001"
+    },
+    "hud_slot_silentium_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue549\uf001"
+    },
+    "hud_slot_silentium_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue54a\uf001"
+    },
+    "hud_slot_silentium_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue54b\uf001"
+    },
+    "hud_slot_silentium_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue54c\uf001"
+    },
+    "hud_slot_silentium_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue54d\uf001"
+    },
+    "hud_slot_silentium_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue54e\uf001"
+    },
+    "hud_slot_silentium_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue54f\uf001"
+    },
+    "hud_slot_silentium_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue550\uf001"
+    },
+    "hud_slot_silentium_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue551\uf001"
+    },
+    "hud_slot_silentium_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue552\uf001"
+    },
+    "hud_slot_silentium_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue553\uf001"
+    },
+    "hud_slot_silentium_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue554\uf001"
+    },
+    "hud_slot_silentium_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue555\uf001"
+    },
+    "hud_slot_silentium_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue556\uf001"
+    },
+    "hud_slot_silentium_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue557\uf001"
+    },
+    "hud_slot_silentium_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue558\uf001"
+    },
+    "hud_slot_silentium_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue559\uf001"
+    },
+    "hud_slot_silentium_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue55a\uf001"
+    },
+    "hud_slot_silentium_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue55b\uf001"
+    },
+    "hud_name_silentium": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue55c\uf000\ue55d\uf000\ue55e\uf001",
+      "ink": 91
+    },
+    "hud_slot_lumen_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue55f\uf001"
+    },
+    "hud_slot_lumen_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue560\uf001"
+    },
+    "hud_slot_lumen_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue561\uf001"
+    },
+    "hud_slot_lumen_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue562\uf001"
+    },
+    "hud_slot_lumen_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue563\uf001"
+    },
+    "hud_slot_lumen_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue564\uf001"
+    },
+    "hud_slot_lumen_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue565\uf001"
+    },
+    "hud_slot_lumen_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue566\uf001"
+    },
+    "hud_slot_lumen_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue567\uf001"
+    },
+    "hud_slot_lumen_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue568\uf001"
+    },
+    "hud_slot_lumen_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue569\uf001"
+    },
+    "hud_slot_lumen_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue56a\uf001"
+    },
+    "hud_slot_lumen_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue56b\uf001"
+    },
+    "hud_slot_lumen_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue56c\uf001"
+    },
+    "hud_slot_lumen_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue56d\uf001"
+    },
+    "hud_slot_lumen_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue56e\uf001"
+    },
+    "hud_slot_lumen_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue56f\uf001"
+    },
+    "hud_slot_lumen_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue570\uf001"
+    },
+    "hud_slot_lumen_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue571\uf001"
+    },
+    "hud_slot_lumen_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue572\uf001"
+    },
+    "hud_slot_lumen_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue573\uf001"
+    },
+    "hud_slot_lumen_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue574\uf001"
+    },
+    "hud_slot_lumen_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue575\uf001"
+    },
+    "hud_slot_lumen_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue576\uf001"
+    },
+    "hud_slot_lumen_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue577\uf001"
+    },
+    "hud_slot_lumen_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue578\uf001"
+    },
+    "hud_slot_lumen_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue579\uf001"
+    },
+    "hud_slot_lumen_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue57a\uf001"
+    },
+    "hud_slot_lumen_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue57b\uf001"
+    },
+    "hud_slot_lumen_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue57c\uf001"
+    },
+    "hud_slot_lumen_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue57d\uf001"
+    },
+    "hud_slot_lumen_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue57e\uf001"
+    },
+    "hud_slot_lumen_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue57f\uf001"
+    },
+    "hud_slot_lumen_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue580\uf001"
+    },
+    "hud_name_lumen": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue581\uf000\ue582\uf001",
+      "ink": 50
+    },
+    "hud_slot_lucerna_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue583\uf001"
+    },
+    "hud_slot_lucerna_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue584\uf001"
+    },
+    "hud_slot_lucerna_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue585\uf001"
+    },
+    "hud_slot_lucerna_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue586\uf001"
+    },
+    "hud_slot_lucerna_4": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue587\uf001"
+    },
+    "hud_slot_lucerna_5": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue588\uf001"
+    },
+    "hud_slot_lucerna_6": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue589\uf001"
+    },
+    "hud_slot_lucerna_7": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue58a\uf001"
+    },
+    "hud_slot_lucerna_8": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue58b\uf001"
+    },
+    "hud_slot_lucerna_9": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue58c\uf001"
+    },
+    "hud_slot_lucerna_10": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue58d\uf001"
+    },
+    "hud_slot_lucerna_11": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue58e\uf001"
+    },
+    "hud_slot_lucerna_12": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue58f\uf001"
+    },
+    "hud_slot_lucerna_13": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue590\uf001"
+    },
+    "hud_slot_lucerna_14": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue591\uf001"
+    },
+    "hud_slot_lucerna_15": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue592\uf001"
+    },
+    "hud_slot_lucerna_16": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue593\uf001"
+    },
+    "hud_slot_lucerna_17": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue594\uf001"
+    },
+    "hud_slot_lucerna_18": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue595\uf001"
+    },
+    "hud_slot_lucerna_19": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue596\uf001"
+    },
+    "hud_slot_lucerna_20": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue597\uf001"
+    },
+    "hud_slot_lucerna_21": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue598\uf001"
+    },
+    "hud_slot_lucerna_22": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue599\uf001"
+    },
+    "hud_slot_lucerna_23": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue59a\uf001"
+    },
+    "hud_slot_lucerna_24": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue59b\uf001"
+    },
+    "hud_slot_lucerna_25": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue59c\uf001"
+    },
+    "hud_slot_lucerna_26": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue59d\uf001"
+    },
+    "hud_slot_lucerna_27": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue59e\uf001"
+    },
+    "hud_slot_lucerna_28": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue59f\uf001"
+    },
+    "hud_slot_lucerna_29": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue5a0\uf001"
+    },
+    "hud_slot_lucerna_30": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue5a1\uf001"
+    },
+    "hud_slot_lucerna_31": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue5a2\uf001"
+    },
+    "hud_slot_lucerna_32": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue5a3\uf001"
+    },
+    "hud_slot_lucerna_lit": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue5a4\uf001"
+    },
+    "hud_name_lucerna": {
+      "cols": 3,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue5a5\uf000\ue5a6\uf000\ue5a7\uf001",
+      "ink": 91
+    },
+    "hud_ring": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 112,
+      "text": "\ue5a8\uf001"
+    },
+    "hud_pulse_0": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 112,
+      "text": "\ue5a9\uf001"
+    },
+    "hud_pulse_1": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 112,
+      "text": "\ue5aa\uf001"
+    },
+    "hud_pulse_2": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 112,
+      "text": "\ue5ab\uf001"
+    },
+    "hud_pulse_3": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 112,
+      "text": "\ue5ac\uf001"
+    },
+    "hud_slot_empty": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 96,
+      "text": "\ue5ad\uf001"
+    },
+    "hud_key_lmb": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 28,
+      "text": "\ue5ae\uf001"
+    },
+    "hud_key_rmb": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 28,
+      "text": "\ue5af\uf001"
+    },
+    "hud_key_q": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 28,
+      "text": "\ue5b0\uf001"
+    },
+    "hud_key_f": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 28,
+      "text": "\ue5b1\uf001"
+    },
+    "hud_cast_back": {
+      "cols": 16,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue5b2\uf000\ue5b3\uf000\ue5b4\uf000\ue5b5\uf000\ue5b6\uf000\ue5b7\uf000\ue5b8\uf000\ue5b9\uf000\ue5ba\uf000\ue5bb\uf000\ue5bc\uf000\ue5bd\uf000\ue5be\uf000\ue5bf\uf000\ue5c0\uf000\ue5c1\uf001"
+    },
+    "hud_fill_fire": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 16,
+      "text": "\ue5c2\uf001"
+    },
+    "hud_fill_frost": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 16,
+      "text": "\ue5c3\uf001"
+    },
+    "hud_fill_storm": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 16,
+      "text": "\ue5c4\uf001"
+    },
+    "hud_fill_void": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 16,
+      "text": "\ue5c5\uf001"
+    },
+    "hud_fill_light": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 16,
+      "text": "\ue5c6\uf001"
+    },
+    "hud_fill_earth": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 16,
+      "text": "\ue5c7\uf001"
+    },
+    "hud_fill_white": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 16,
+      "text": "\ue5c8\uf001"
+    },
+    "hud_fill_red": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 16,
+      "text": "\ue5c9\uf001"
+    },
+    "hud_fill_grey": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 16,
+      "text": "\ue5ca\uf001"
+    },
+    "hud_spark": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 48,
+      "text": "\ue5cb\uf001"
+    },
+    "hud_state_interrupted": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue5cc\uf000\ue5cd\uf001",
+      "ink": 65
+    },
+    "hud_state_cancelled": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue5ce\uf000\ue5cf\uf001",
+      "ink": 65
+    },
+    "hud_state_channel": {
+      "cols": 2,
+      "rows": 1,
+      "tile": 40,
+      "text": "\ue5d0\uf000\ue5d1\uf001",
+      "ink": 46
+    },
+    "hud_hint_cancel": {
+      "cols": 5,
+      "rows": 1,
+      "tile": 32,
+      "text": "\ue5d2\uf000\ue5d3\uf000\ue5d4\uf000\ue5d5\uf000\ue5d6\uf001",
+      "ink": 152
+    },
+    "andlist_warning_locus": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue5d7\uf000\ue5d8\uf001\n\ue5d9\uf000\ue5da\uf001"
+    },
+    "andlist_warning_band": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue5db\uf000\ue5dc\uf001\n\ue5dd\uf000\ue5de\uf001"
+    },
+    "andlist_warning_lane": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue5df\uf000\ue5e0\uf001\n\ue5e1\uf000\ue5e2\uf001"
+    },
+    "andlist_warning_rail": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue5e3\uf001"
+    },
+    "andlist_warning_gap": {
+      "cols": 1,
+      "rows": 1,
+      "tile": 256,
+      "text": "\ue5e4\uf001"
+    },
+    "andlist_warning_blades_out": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue5e5\uf000\ue5e6\uf001\n\ue5e7\uf000\ue5e8\uf001"
+    },
+    "andlist_warning_blades_back": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue5e9\uf000\ue5ea\uf001\n\ue5eb\uf000\ue5ec\uf001"
+    },
+    "andlist_warning_cross": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue5ed\uf000\ue5ee\uf001\n\ue5ef\uf000\ue5f0\uf001"
+    },
+    "andlist_warning_fracture": {
+      "cols": 2,
+      "rows": 2,
+      "tile": 256,
+      "text": "\ue5f1\uf000\ue5f2\uf001\n\ue5f3\uf000\ue5f4\uf001"
+    }
+  },
+  "numerals": {
+    "large": {
+      "height": 40,
+      "glyphs": {
+        "0": {
+          "text": "\ue5f5",
+          "width": 28
+        },
+        "1": {
+          "text": "\ue5f6",
+          "width": 28
+        },
+        "2": {
+          "text": "\ue5f7",
+          "width": 28
+        },
+        "3": {
+          "text": "\ue5f8",
+          "width": 28
+        },
+        "4": {
+          "text": "\ue5f9",
+          "width": 28
+        },
+        "5": {
+          "text": "\ue5fa",
+          "width": 28
+        },
+        "6": {
+          "text": "\ue5fb",
+          "width": 28
+        },
+        "7": {
+          "text": "\ue5fc",
+          "width": 28
+        },
+        "8": {
+          "text": "\ue5fd",
+          "width": 28
+        },
+        "9": {
+          "text": "\ue5fe",
+          "width": 28
+        },
+        ".": {
+          "text": "\ue5ff",
+          "width": 12
+        }
+      }
+    },
+    "small": {
+      "height": 28,
+      "glyphs": {
+        "0": {
+          "text": "\ue600",
+          "width": 16
+        },
+        "1": {
+          "text": "\ue601",
+          "width": 16
+        },
+        "2": {
+          "text": "\ue602",
+          "width": 16
+        },
+        "3": {
+          "text": "\ue603",
+          "width": 16
+        },
+        "4": {
+          "text": "\ue604",
+          "width": 16
+        },
+        "5": {
+          "text": "\ue605",
+          "width": 16
+        },
+        "6": {
+          "text": "\ue606",
+          "width": 16
+        },
+        "7": {
+          "text": "\ue607",
+          "width": 16
+        },
+        "8": {
+          "text": "\ue608",
+          "width": 16
+        },
+        "9": {
+          "text": "\ue609",
+          "width": 16
+        },
+        ".": {
+          "text": "\ue60a",
+          "width": 8
+        }
+      }
+    }
+  }
+}

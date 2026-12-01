@@ -15,3 +15,5 @@ replay_pid*
 !.env.example
 *.jks
 *.keystore
+
+__pycache__/

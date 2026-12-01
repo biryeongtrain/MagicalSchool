@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "kim.biryeong.minigame.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ServerGamePacketListenerImplMixin",
+    "HudScreenInputMixin",
+    "MannequinAccessor",
+    "ExamDamageMixin",
+    "ExamPlayerDamageMixin",
+    "AndlistAutoHostMixin",
+    "AndlistCinematicMixin",
+    "AndlistPoseInterpolationMixin",
+    "SchoolCameraChunksMixin",
+    "SpellcasterIllagerAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

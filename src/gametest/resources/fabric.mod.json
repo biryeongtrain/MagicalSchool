@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "id": "minigame-template-gametest",
+  "id": "magical-school-gametest",
   "version": "1.0.0",
   "name": "Minigame Template GameTests",
   "environment": "server",
   "entrypoints": {
-    "fabric-gametest": ["kim.biryeong.minigame.TemplateGameTest"]
+    "fabric-gametest": ["kim.biryeong.minigame.TemplateGameTest", "kim.biryeong.minigame.MagicGameTest", "kim.biryeong.minigame.SkillKeysGameTest", "kim.biryeong.minigame.SchoolsGameTest", "kim.biryeong.minigame.SpellBookScreenGameTest", "kim.biryeong.minigame.PvpGameTest", "kim.biryeong.minigame.CommandAliasesGameTest", "kim.biryeong.minigame.exam.ExamGameTest"]
   },
   "depends": {
-    "minigame-template": "*"
+    "magicalschool": "*"
   }
 }
